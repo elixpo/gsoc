@@ -123,12 +123,12 @@ const CARDS: Record<string, () => React.ReactNode> = {
       title="Where and when"
       facts={[
         { label: "Submit on", value: <a href={GSOC_URL}>the official GSoC website</a> },
-        { label: "When", value: "During the contributor application period" },
+        { label: "When", value: "15–30 March 2027 (18:00 UTC)" },
         { label: "Dates", value: <a href={GSOC_TIMELINE_URL}>Google&apos;s official timeline</a> },
         { label: "Draft review", value: mail },
       ]}
       cta={{ href: "#the-template", label: "Jump to the template" }}
-      note="Google has not announced the 2027 dates yet."
+      note="Dates from Google's official GSoC 2027 timeline."
     />
   ),
   selection: () => (

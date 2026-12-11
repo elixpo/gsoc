@@ -31,7 +31,7 @@ SIZES = {90, 175, 350}
 DIFFICULTIES = {"Easy", "Intermediate", "Hard"}
 STATUS_BANNER = (
     "Elixpo is applying to be a mentoring organisation for Google Summer of Code 2027. "
-    "Google announces accepted organisations after the application period."
+    "Organisation applications run 18 January – 2 February 2027, and Google publishes the accepted organisations on 18 February."
 )
 CAPACITY = "In 2027 we plan to mentor one contributor, so every accepted contributor gets two mentors' full attention."
 HOME_CAPACITY = "In 2027 we plan to mentor one contributor, so every accepted contributor gets two mentors' full attention: a primary and a backup mentor on every project."
@@ -127,7 +127,7 @@ NAV_LABELS = ["Ideas", "Codebases", "Mentors", "Get involved", "Proposal", "Time
 NAV_GROUP_COUNT = 4
 # Pages without a TL;DR (src/lib/content.ts TLDR_EXEMPT): the timeline is only the timeline and a call to action.
 TLDR_EXEMPT = ["/timeline/"]
-# Inner pages without a hero card: the timeline (coming soon) is only the timeline and a call to action.
+# Inner pages without a hero card: the timeline is only the dated timeline and a call to action.
 HERO_CARD_EXEMPT = ["/timeline/"]
 NOT_IN_NAV = ["/selection/", "/ai-policy/", "/glossary/", "/agenda/", "/about/", "/operations/", "/why-elixpo/", "/warm-up/"]
 # The four codebases on /projects/ (content/projects/*.md).
@@ -715,12 +715,14 @@ def check_site(site: Path, launched: bool) -> list[str]:
         for role in ("Primary mentor", "Backup mentor"):
             expect(f'<li class="chip">{role}</li>' in source, f"/mentors/: {role!r} chip missing")
 
-    # Timeline: usual phases, no dates, link to Google's timeline
+    # Timeline: the official 2027 dates, the phases in order, a link to Google's timeline
     if "/timeline/" in raw:
         text = parsed["/timeline/"].text
         for phase in TIMELINE_PHASES:
             expect(phase in text, f"/timeline/: phase {phase!r} missing")
         expect(f'href="{GSOC_TIMELINE_URL}"' in raw["/timeline/"], "/timeline/: link to Google's official timeline missing")
+        for date in ("18 January", "2 February", "18 February", "15 March", "30 March", "29 April", "24 May"):
+            expect(date in text, f"/timeline/: official 2027 date {date!r} missing")
 
     # Proposal page links to the pages that left the main navigation
     if "/proposal/" in raw:

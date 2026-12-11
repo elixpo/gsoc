@@ -87,7 +87,7 @@ export const UDYAM_VERIFY_URL = "https://udyamregistration.gov.in/Udyam_Verify.a
 // TODO: link the source repository (github.com/elixpo/gsoc) from the footer once it is public.
 
 export const STATUS_BANNER =
-  "Elixpo is applying to be a mentoring organisation for Google Summer of Code 2027. Google announces accepted organisations after the application period.";
+  "Elixpo is applying to be a mentoring organisation for Google Summer of Code 2027. Organisation applications run 18 January – 2 February 2027, and Google publishes the accepted organisations on 18 February.";
 /** Intended intake, stated at the top of the ideas list as Google's mentor guide asks. */
 export const CAPACITY_STATEMENT = "In 2027 we plan to mentor one contributor, so every accepted contributor gets two mentors' full attention.";
 /** The same plan, stated in the home hero. */
@@ -215,7 +215,7 @@ export const SITE_MAP: readonly SiteMapEntry[] = [
   { href: "/proposal/", label: "Proposal template", about: "The sections every proposal must contain." },
   { href: "/selection/", label: "Selection criteria", menu: "Apply", short: "How we select", about: "How mentors evaluate applications." },
   { href: "/ai-policy/", label: "AI policy", menu: "Apply", about: "Permitted use of AI tools, and what you must disclose." },
-  { href: "/timeline/", label: "Timeline", about: "The stages of the programme and where official dates are published." },
+  { href: "/timeline/", label: "Timeline", about: "The official GSoC 2027 dates and what each stage means." },
   { href: "/mentors/", label: "Mentors", about: "Mentors, the organisation administrators and the programme coordinator." },
   { href: "/operations/", label: "How we run the programme", menu: "About the programme", short: "How we run it", about: "Weekly cadence, mentor cover, evaluations, escalation and what happens after the programme." },
   { href: "/faq/", label: "FAQ", about: "Answers to common questions." },
