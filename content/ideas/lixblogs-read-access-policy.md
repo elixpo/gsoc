@@ -19,6 +19,8 @@ skills:
   - Cloudflare D1 (helpful)
 related_issues:
   - "559 LixBlogs Access Policy: one read rule for every route, checked by a conformance harness"
+  - "636 Test the edge cases of redactSecretBlogAuthor"
+  - "637 Test the alias checks in publicBlogVisibilityWhere"
   - "507 Popular tags count drafts, trashed, and secret posts"
   - "510 Collab status endpoint exposes draft editor identity without permission"
   - "511 Blog collaborator list is readable for any draft by any signed-in user"
@@ -118,7 +120,7 @@ and adds access-aware full-text search.
    cause in your own words, then {{warm-up-results}}.
 3. Read `migrations/` and the existing tests in `tests/`, and describe how data
    and tests are structured today.
-4. Take an [open issue labelled `warm-up`](https://github.com/elixpo/blogs.elixpo/issues?q=is%3Aissue+is%3Aopen+label%3Awarm-up), such as the tests for `lib/readAccess.js`, open a pull
+4. Take an [open issue labelled `warm-up`](https://github.com/elixpo/blogs.elixpo/issues?q=is%3Aissue+is%3Aopen+label%3Awarm-up), such as #636 or #637 (tests for `lib/readAccess.js`), open a pull
    request, and respond to review until it is merged or closed.
 
 ## Terms used on this page
