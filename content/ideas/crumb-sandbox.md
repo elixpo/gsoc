@@ -100,7 +100,7 @@ network rules and the full escape suite.
    `crates/crumb-mcp/src/client.rs`, and describe what each confines today.
 3. Check which GitHub-hosted runners support Landlock and `sandbox-exec`, and
    share what you find, then {{warm-up-results}}.
-4. Take a warm-up issue such as #328, #329 or #330, open a pull request, and
+4. Take a warm-up issue such as #329, #338 or #340, open a pull request, and
    respond to review until it is merged or closed.
 
 ## Terms used on this page

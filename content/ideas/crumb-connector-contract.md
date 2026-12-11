@@ -93,7 +93,7 @@ contract makes that guarantee explicit and unblocks the planned connectors.
 3. Read the connector planning issues linked under Material and the design
    discussion on #254, and summarise the requirements in your own words, then
    {{warm-up-results}}.
-4. Take a warm-up issue such as #330 or #328, open a pull request, and
+4. Take a warm-up issue such as #338 or #340, open a pull request, and
    respond to review until it is merged or closed.
 
 ## Terms used on this page

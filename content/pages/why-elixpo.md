@@ -109,7 +109,8 @@ GirlScript Summer of Code 2025, OSCI 2025 and ESSOC 2026. See
 
 ## Are the commitments written down?
 
-Yes. Every organiser and mentor signs the same one-page commitment.
+There is one written, one-page commitment that every organiser and mentor
+signs, published on the [agreements page](/agreements/).
 {{commitment-status}}
 Everyone follows the [Code of Conduct](/code-of-conduct/).
 
