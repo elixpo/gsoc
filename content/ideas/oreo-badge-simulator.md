@@ -21,7 +21,7 @@ related_issues:
   - "64 Falera Simulator: run FaleraOS and the falera CLI end to end without a badge"
   - "67 List the modules that import hardware directly"
   - "227 Read the battery through api.py in home.py"
-  - "47 feat: Oreo 2.0 Mega-Refactor, Simulator & Market Apps (prior art)"
+  - "196 Colors palette, store capacity guard and shared scrollbar (from sea-deep's simulator prototype)"
 ---
 
 ## Description
@@ -43,10 +43,10 @@ protocol, the way a badge runs them. The contracts between the two sides
 proven together on a physical badge.
 
 An outside contributor, sea-deep, built a desktop simulator prototype in
-CPython and pygame ([#47](https://github.com/elixpo/falera/pull/47)). Parts
-of it were merged with credit in
+CPython and pygame, in a pull request that is no longer on GitHub. Parts of
+it were merged with credit in
 [#196](https://github.com/elixpo/falera/pull/196); the simulator itself was
-kept for this project. It is prior art to study, not a base: it runs CPython
+left for this project. It is prior art to study, not a base: it runs CPython
 rather than MicroPython, and the CLI cannot drive it.
 
 **Impact.** A simulator that the real `falera` tool can connect to as if it
@@ -111,8 +111,8 @@ deterministic clock and building or stubbing the C usermods.
    is tested today.
 4. Install the MicroPython unix port, try to enter its raw REPL the way
    `SerialLink.enter` does, and record what works, then {{warm-up-results}}.
-5. Take a warm-up issue such as #227 or #67, open a pull request, and respond
-   to review until it is merged or closed.
+5. Take a warm-up issue such as #67, #65 or #66, open a pull request, and
+   respond to review until it is merged or closed.
 
 ## Terms used on this page
 

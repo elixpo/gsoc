@@ -83,8 +83,9 @@ and adds automated tests so that it stays usable.
    {{warm-up-results}}.
 3. Locate where shapes are created and rendered in `packages/lixsketch/src/`,
    and how a shape's ID, label and bindings are stored.
-4. Take a small accessibility issue such as #233 or #234, open a pull
-   request, and respond to review until it is merged or closed.
+4. Take an [open issue labelled `warm-up`](https://github.com/elixpo/sketch.elixpo/issues?q=is%3Aissue+is%3Aopen+label%3Awarm-up) in LixSketch, open a pull request, and respond to review
+   until it is merged or closed. Don't open a pull request that implements
+   this idea itself before the programme: discuss designs on #213 instead.
 
 ## Terms used on this page
 
