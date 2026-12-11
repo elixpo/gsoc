@@ -47,7 +47,9 @@ the [official Google Summer of Code site](https://summerofcode.withgoogle.com/).
 
 - Elixpo is **applying** to be a mentoring organisation for Google Summer of
   Code 2027.
-- Google announces accepted organisations after the application period.
+- Organisation applications run 18 January – 2 February 2027. Google
+  publishes the accepted organisations on 18 February, and contributor
+  applications run 15–30 March. See the [timeline](/timeline/).
 - In 2027 we plan to mentor **one contributor**.
 
 Prospective contributors can read the ideas, ask questions and contribute to

@@ -139,7 +139,7 @@ export type Page = {
   tldrHtml: string[];
 };
 
-/** Pages without a TL;DR: the timeline is only the (coming soon) timeline and a call to action. */
+/** Pages without a TL;DR: the timeline is only the dated timeline and a call to action. */
 export const TLDR_EXEMPT = ["timeline"] as const;
 export const TLDR_MIN = 3;
 export const TLDR_MAX = 6;

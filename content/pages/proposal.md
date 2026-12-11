@@ -4,7 +4,7 @@ description: The proposal template for Elixpo's GSoC 2027 ideas: synopsis, appro
 heading: Proposal *template*
 lead: Your proposal is your plan for one Elixpo project idea. Start with what Google provides, then use Elixpo's template below, in this order. Write it yourself; be specific and concise.
 tldr:
-  - "Google provides the official guidance: its contributor guide on [writing a proposal](https://google.github.io/gsocguides/student/writing-a-proposal), submission only through the [official GSoC website](https://summerofcode.withgoogle.com/) during the contributor application period, and the dates on its [official timeline](https://developers.google.com/open-source/gsoc/timeline). Google has not announced the 2027 dates yet."
+  - "Google provides the official guidance: its contributor guide on [writing a proposal](https://google.github.io/gsocguides/student/writing-a-proposal), submission only through the [official GSoC website](https://summerofcode.withgoogle.com/) during the contributor application period, and the dates on its [official timeline](https://developers.google.com/open-source/gsoc/timeline). For 2027, proposals are accepted from 15 to 30 March."
   - Your proposal is your plan for one idea. ==Write it yourself.==
   - ==Complete at least one of the idea's warm-up tasks first.==
   - Use the sections of [the template](#the-template), in order, including a timeline with a midterm checkpoint.
@@ -31,7 +31,8 @@ first; the rest of this page adds what Elixpo asks for.
    considered.
 3. **When.** The dates are on Google's
    [official timeline](https://developers.google.com/open-source/gsoc/timeline).
-   Google has not announced the 2027 dates yet.
+   For 2027, contributor applications open on ==15 March and close on 30 March
+   at 18:00 UTC==.
 
 ## Before you write
 
