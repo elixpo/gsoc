@@ -44,8 +44,8 @@ checked on 11 December 2026.
    mentoring organisation in this window; Google decides which organisations
    take part.
 2. **Organisations are announced** (18 February). Google publishes the list
-   of accepted organisations. If Elixpo is accepted, this site and GitHub
-   Discussions say so the same day.
+   of accepted organisations. If Google accepts Elixpo's application, this
+   site and GitHub Discussions say so the same day.
 3. **Contributors apply** (15–30 March). Contributors submit proposals only
    through the official GSoC website. Talk to mentors, complete a warm-up task
    and send a draft before the deadline, not on the last day.
