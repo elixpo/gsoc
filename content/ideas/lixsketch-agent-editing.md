@@ -88,7 +88,7 @@ operations such as align and distribute.
    `packages/lixsketch/test/`. No private keys are needed.
 2. Read `packages/lixsketch/src/mcp/scene.js` and describe how a patch is
    applied and when it is rejected, then {{warm-up-results}}.
-3. Take a warm-up issue such as #258 or #259, open a pull request, and
+3. Take an [open, unassigned issue labelled `warm-up`](https://github.com/elixpo/sketch.elixpo/issues?q=is%3Aissue+is%3Aopen+label%3Awarm-up+no%3Aassignee) in LixSketch, open a pull request, and
    respond to review until it is merged or closed.
 
 ## Terms used on this page

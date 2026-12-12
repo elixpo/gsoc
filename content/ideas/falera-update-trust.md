@@ -85,8 +85,7 @@ TUF and Uptane.
    `python3 -m unittest discover -s tests`. No badge hardware is required.
 2. Read `oreoOS/ota.py`, `oreoOS/store.py` and `tools/build_release.py`, and
    write down what each one trusts, then {{warm-up-results}}.
-3. Take [#226](https://github.com/elixpo/falera/issues/226) (document the App
-   Store index format), open a pull request, and respond to review until it is
+3. Take an [open, unassigned issue labelled `warm-up`](https://github.com/elixpo/falera/issues?q=is%3Aissue+is%3Aopen+label%3Awarm-up+no%3Aassignee) in Falera, open a pull request, and respond to review until it is
    merged or closed.
 
 ## Terms used on this page
