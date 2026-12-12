@@ -4,7 +4,7 @@ description: The mentors, organisation administrators and programme coordinator 
 heading: Mentors *and organisers*
 lead: The mentors and organisers responsible for Elixpo's Google Summer of Code 2027 application, the ideas each mentor supervises, and how to contact them.
 tldr:
-  - Three mentors: Ayushman Bhattacharya, Vivek Yadav and Divyanshu.
+  - Three mentors: Ayushman Bhattacharya, Vivek Yadav and Divyanshu Jha.
   - ==Every idea has a primary and a backup mentor.==
   - Organisation administrators: Ayushman Bhattacharya (lead) and Vivek Yadav. Programme coordinator: Anwesha Chakraborty.
   - Mentors aim to ==reply within 48 hours on weekdays==.
