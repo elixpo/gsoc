@@ -36,6 +36,7 @@ export const IDEA_DISCUSSIONS: Record<string, number> = {
   "crumb-connector-contract": 95,
   "oreo-badge-simulator": 96,
   "falera-update-trust": 97,
+  "lixblogs-markdown-converter": 111,
 };
 /** What Discussions is for, once open. */
 const DISCUSSIONS_PURPOSE = "GitHub Discussions is where applicants introduce themselves, ask about the ideas and share warm-up results.";
