@@ -94,7 +94,7 @@ import path are a complete result on their own.
 2. Convert the same short post (a heading, a checklist and a Mermaid block)
    with `parseMarkdownToBlocks()` and with the CLI's `markdownToBlocks()`, and
    describe the differences, then {{warm-up-results}}.
-3. Take a LixBlogs warm-up issue, open a pull request, and respond to review
+3. Take an [open, unassigned issue labelled `warm-up`](https://github.com/elixpo/blogs.elixpo/issues?q=is%3Aissue+is%3Aopen+label%3Awarm-up+no%3Aassignee) in LixBlogs, open a pull request, and respond to review
    until it is merged or closed.
 
 ## Terms used on this page
