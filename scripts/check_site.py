@@ -36,7 +36,7 @@ STATUS_BANNER = (
 CAPACITY = "In 2027 we plan to mentor one contributor, so every accepted contributor gets two mentors' full attention."
 HOME_CAPACITY = "In 2027 we plan to mentor one contributor, so every accepted contributor gets two mentors' full attention: a primary and a backup mentor on every project."
 # Home hero stats row: numerals and labels, in order (src/app/page.tsx).
-HOME_STATS = [("1", "contributor in 2027"), ("7", "project ideas"), ("2", "mentors on every idea"), ("4", "codebases")]
+HOME_STATS = [("1", "contributor in 2027"), ("8", "project ideas"), ("2", "mentors on every idea"), ("4", "codebases")]
 # Credential strip under the home hero: verified facts from elixpo/content/history.json.
 HOME_CREDENTIALS = [("Hacktoberfest 2024 & 2025", "maintainer-led participation"),
                     ("47 pull requests merged", "Hacktoberfest 2025, from 24 GitHub accounts"),
