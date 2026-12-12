@@ -57,6 +57,7 @@ Everything in this programme is built around that path:
 | 5 | [Crumb connector contract and offline conformance kit](https://gsoc.elixpo.com/ideas/crumb-connector-contract/) | Crumb | Rust, agent security | 175 h | Hard |
 | 6 | [Falera Simulator: FaleraOS and its CLI without a badge](https://gsoc.elixpo.com/ideas/oreo-badge-simulator/) | Falera | Embedded, open hardware | 175 h | Intermediate |
 | 7 | [FaleraOS update trust: signed OTA and App Store](https://gsoc.elixpo.com/ideas/falera-update-trust/) | Falera | Embedded security | 175 h | Hard |
+| 8 | [LixBlogs Markdown converter: one round trip for every path](https://gsoc.elixpo.com/ideas/lixblogs-markdown-converter/) | LixBlogs | Content formats | 90 h | Intermediate |
 
 The full descriptions, warm-up tasks and mentors are on
 [gsoc.elixpo.com/ideas](https://gsoc.elixpo.com/ideas/). The source text is in

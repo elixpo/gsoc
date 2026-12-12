@@ -9,7 +9,7 @@ tldr:
   - ==Complete at least one of the idea's warm-up tasks first.==
   - Use the sections of [the template](#the-template), in order, including a timeline with a midterm checkpoint.
   - Send a draft to [gsoc@elixpo.com](mailto:gsoc@elixpo.com) so that mentors can comment on it.
-  - Choose your idea first: [browse the seven project ideas](/ideas/).
+  - Choose your idea first: [browse the eight project ideas](/ideas/).
 next:
   - /selection/
   - /ai-policy/

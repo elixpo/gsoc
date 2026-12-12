@@ -825,7 +825,9 @@ def check_site(site: Path, launched: bool) -> list[str]:
             expect(str(info["name"]) in faq.text, f"/faq/: mentor {info['name']} missing from the FAQ")
         counts = {size: sum(1 for idea in ideas if int(str(idea["size_hours"])) == size) for size in SIZES}
         mix = [(size, counts[size]) for size in sorted(SIZES, reverse=True) if counts[size]]
-        sentence = f"{NUMBER_WORDS[mix[0][1]].capitalize()} ideas are {mix[0][0]} hours" + "".join(f" and {NUMBER_WORDS[n]} are {size} hours" for size, n in mix[1:])
+        sentence = f"{NUMBER_WORDS[mix[0][1]].capitalize()} ideas are {mix[0][0]} hours" + "".join(
+            f" and {NUMBER_WORDS[n]} {'is' if n == 1 else 'are'} {size} hours" for size, n in mix[1:]
+        )
         expect(sentence in faq.text, f"/faq/: size counts out of date; expected {sentence!r}")
     if people_page:
         for info in team.values():

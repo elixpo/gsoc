@@ -9,7 +9,7 @@ tldr:
   - The ideas belong to four codebases released as hosted services, npm packages and a Debian package.
   - No Google Summer of Code idea involves payments, pricing or paid features.
   - Two mentors, human review, and replies within 48 hours on weekdays.
-  - [Browse the seven project ideas](/ideas/).
+  - [Browse the eight project ideas](/ideas/).
 next:
   - /contributor-guide/
   - /ideas/

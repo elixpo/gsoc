@@ -9,7 +9,7 @@ tldr:
   - In October 2025 the Chapter repository merged 47 Hacktoberfest pull requests from 24 GitHub accounts.
   - Every step in the record links its public source and states the precision of its date.
   - Outside contributors also work in the participating projects: Senthil455 had 44 pull requests merged in LixBlogs in October 2026.
-  - [Browse the seven project ideas](/ideas/).
+  - [Browse the eight project ideas](/ideas/).
 next:
   - /ideas/
   - /mentors/
