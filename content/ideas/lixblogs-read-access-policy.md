@@ -120,7 +120,7 @@ and adds access-aware full-text search.
    cause in your own words, then {{warm-up-results}}.
 3. Read `migrations/` and the existing tests in `tests/`, and describe how data
    and tests are structured today.
-4. Take an [open issue labelled `warm-up`](https://github.com/elixpo/blogs.elixpo/issues?q=is%3Aissue+is%3Aopen+label%3Awarm-up), such as #636 or #637 (tests for `lib/readAccess.js`), open a pull
+4. Take an [open, unassigned issue labelled `warm-up`](https://github.com/elixpo/blogs.elixpo/issues?q=is%3Aissue+is%3Aopen+label%3Awarm-up+no%3Aassignee) in LixBlogs, open a pull
    request, and respond to review until it is merged or closed.
 
 ## Terms used on this page

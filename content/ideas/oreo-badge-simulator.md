@@ -111,7 +111,7 @@ deterministic clock and building or stubbing the C usermods.
    is tested today.
 4. Install the MicroPython unix port, try to enter its raw REPL the way
    `SerialLink.enter` does, and record what works, then {{warm-up-results}}.
-5. Take a warm-up issue such as #67, #65 or #66, open a pull request, and
+5. Take an [open, unassigned issue labelled `warm-up`](https://github.com/elixpo/falera/issues?q=is%3Aissue+is%3Aopen+label%3Awarm-up+no%3Aassignee) in Falera, open a pull request, and
    respond to review until it is merged or closed.
 
 ## Terms used on this page
