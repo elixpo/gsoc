@@ -71,7 +71,7 @@ export const PEOPLE: Person[] = [
     portfolio: "https://me.elixpo.com/vivek",
   },
   {
-    name: "Divyanshu", // TODO confirm full name and spelling
+    name: "Divyanshu Jha",
     github: "divyanshuj91",
     roles: ["Mentor"], // TODO confirm
     isMentor: true,

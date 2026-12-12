@@ -5,7 +5,7 @@ heading: Frequently asked *questions*
 lead: Answers to common questions about Elixpo and Google Summer of Code 2027. If your question is not answered here, email gsoc@elixpo.com.
 tldr:
   - Elixpo is applying to be a mentoring organisation for 2027. In 2027 we plan to mentor one contributor, so every accepted contributor gets two mentors' full attention.
-  - Seven ideas, each with a primary and a backup mentor: Ayushman Bhattacharya, Vivek Yadav or Divyanshu.
+  - Seven ideas, each with a primary and a backup mentor: Ayushman Bhattacharya, Vivek Yadav or Divyanshu Jha.
   - No Google Summer of Code idea involves payments, pricing or paid features.
   - Submit your proposal on the [official GSoC website](https://summerofcode.withgoogle.com/); Google sets eligibility and deadlines.
   - Anything else: [gsoc@elixpo.com](mailto:gsoc@elixpo.com).
@@ -52,7 +52,7 @@ needs real design work, and the warm-up tasks are the easy way in. Each idea pag
 
 ## Who are the mentors?
 
-Ayushman Bhattacharya, Vivek Yadav and Divyanshu. Each idea has a primary
+Ayushman Bhattacharya, Vivek Yadav and Divyanshu Jha. Each idea has a primary
 mentor (the contributor's main contact) and a backup mentor (who can step
 in). See [Mentors](/mentors/).
 
