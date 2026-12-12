@@ -36,6 +36,7 @@ export const IDEA_DISCUSSIONS: Record<string, number> = {
   "crumb-connector-contract": 95,
   "oreo-badge-simulator": 96,
   "falera-update-trust": 97,
+  "lixblogs-markdown-converter": 111,
 };
 /** What Discussions is for, once open. */
 const DISCUSSIONS_PURPOSE = "GitHub Discussions is where applicants introduce themselves, ask about the ideas and share warm-up results.";
@@ -208,7 +209,7 @@ export type SiteMapEntry = {
  */
 export const SITE_MAP: readonly SiteMapEntry[] = [
   { href: "/", label: "Home", about: "Elixpo's plans for Google Summer of Code 2027." },
-  { href: "/ideas/", label: "Project ideas", about: "The seven project ideas, with size, difficulty and mentors." },
+  { href: "/ideas/", label: "Project ideas", about: "The eight project ideas, with size, difficulty and mentors." },
   { href: "/projects/", label: "Codebases", about: "The four codebases the ideas belong to." },
   { href: "/contributor-guide/", label: "Get involved", about: "How to prepare and apply, step by step." },
   { href: "/warm-up/", label: "Warm-up", menu: "Apply", about: "Set up each project without keys: commands, checks and known limitations." },

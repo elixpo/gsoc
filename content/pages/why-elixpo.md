@@ -9,7 +9,7 @@ tldr:
   - Three mentors, two administrators and a coordinator, for one planned contributor.
   - Every answer below links the page or public record that supports it.
   - Contact: [gsoc@elixpo.com](mailto:gsoc@elixpo.com).
-  - [Browse the seven project ideas](/ideas/).
+  - [Browse the eight project ideas](/ideas/).
 next:
   - /about/
   - /operations/
@@ -53,9 +53,9 @@ every idea. See the [mentors page](/mentors/).
 
 ## Are the project ideas well defined?
 
-Each of the seven ideas is one problem in one codebase, with expected
+Each of the eight ideas is one problem in one codebase, with expected
 outcomes, what is out of scope, how success is measured, warm-up tasks, a
-size of 175 or 350 hours (the 350-hour ideas also define a 175-hour core),
+size of 90, 175 or 350 hours (the 350-hour ideas also define a 175-hour core),
 and two named mentors. Each idea has a public issue where design discussion
 is open now. Every project can be set up
 from its public repository without private keys. See the

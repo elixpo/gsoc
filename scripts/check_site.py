@@ -36,7 +36,7 @@ STATUS_BANNER = (
 CAPACITY = "In 2027 we plan to mentor one contributor, so every accepted contributor gets two mentors' full attention."
 HOME_CAPACITY = "In 2027 we plan to mentor one contributor, so every accepted contributor gets two mentors' full attention: a primary and a backup mentor on every project."
 # Home hero stats row: numerals and labels, in order (src/app/page.tsx).
-HOME_STATS = [("1", "contributor in 2027"), ("7", "project ideas"), ("2", "mentors on every idea"), ("4", "codebases")]
+HOME_STATS = [("1", "contributor in 2027"), ("8", "project ideas"), ("2", "mentors on every idea"), ("4", "codebases")]
 # Credential strip under the home hero: verified facts from elixpo/content/history.json.
 HOME_CREDENTIALS = [("Hacktoberfest 2024 & 2025", "maintainer-led participation"),
                     ("47 pull requests merged", "Hacktoberfest 2025, from 24 GitHub accounts"),
@@ -825,7 +825,9 @@ def check_site(site: Path, launched: bool) -> list[str]:
             expect(str(info["name"]) in faq.text, f"/faq/: mentor {info['name']} missing from the FAQ")
         counts = {size: sum(1 for idea in ideas if int(str(idea["size_hours"])) == size) for size in SIZES}
         mix = [(size, counts[size]) for size in sorted(SIZES, reverse=True) if counts[size]]
-        sentence = f"{NUMBER_WORDS[mix[0][1]].capitalize()} ideas are {mix[0][0]} hours" + "".join(f" and {NUMBER_WORDS[n]} are {size} hours" for size, n in mix[1:])
+        sentence = f"{NUMBER_WORDS[mix[0][1]].capitalize()} ideas are {mix[0][0]} hours" + "".join(
+            f" and {NUMBER_WORDS[n]} {'is' if n == 1 else 'are'} {size} hours" for size, n in mix[1:]
+        )
         expect(sentence in faq.text, f"/faq/: size counts out of date; expected {sentence!r}")
     if people_page:
         for info in team.values():

@@ -40,8 +40,8 @@ frontmatter: three to six short points with the page's most important facts or
 actions, shown as the numbered TL;DR row under the hero. Points are inline
 Markdown, so they may contain links. Keep them identical to the page body. The
 last point links back to the relevant project idea(s): the ideas of a codebase,
-or "Browse the seven project ideas" (`/ideas/`) on general pages. Idea pages
-build their TL;DR from the idea's frontmatter and end with "See all seven ideas".
+or "Browse the eight project ideas" (`/ideas/`) on general pages. Idea pages
+build their TL;DR from the idea's frontmatter and end with "See all eight ideas".
 
 ## Ideas
 
@@ -54,6 +54,7 @@ build their TL;DR from the idea's frontmatter and end with "See all seven ideas"
 | 5 | [Crumb connector contract and offline conformance kit](ideas/crumb-connector-contract.md) | Rust, agent security | 175 h | Hard | Vivek Yadav / Ayushman Bhattacharya |
 | 6 | [Falera Simulator: FaleraOS and its CLI without a badge](ideas/oreo-badge-simulator.md) | Embedded, open hardware | 175 h | Intermediate | Ayushman Bhattacharya / Vivek Yadav |
 | 7 | [FaleraOS update trust: signed OTA and App Store](ideas/falera-update-trust.md) | Embedded security | 175 h | Hard | Ayushman Bhattacharya / Divyanshu Jha |
+| 8 | [LixBlogs Markdown converter: one round trip for every path](ideas/lixblogs-markdown-converter.md) | Content formats | 90 h | Intermediate | Divyanshu Jha / Vivek Yadav |
 
 This table is for reading on GitHub. The site builds its own table from the
 idea files, so if you change an idea, update this table in the same pull
