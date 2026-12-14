@@ -80,6 +80,7 @@ The full descriptions, warm-up tasks and mentors are on
 | Ayushman Bhattacharya ([@Circuit-Overtime](https://github.com/Circuit-Overtime)) | Lead organisation administrator, mentor, founder of Elixpo |
 | Vivek Yadav ([@ez-vivek](https://github.com/ez-vivek)) | Organisation administrator, mentor, programme point of contact |
 | Divyanshu Jha ([@divyanshuj91](https://github.com/divyanshuj91)) | Mentor |
+| Souvik Das ([@dasouvik122005](https://github.com/dasouvik122005)) | Mentor |
 
 ## How we run the programme
 

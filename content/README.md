@@ -54,7 +54,7 @@ build their TL;DR from the idea's frontmatter and end with "See all eight ideas"
 | 5 | [Crumb connector contract and offline conformance kit](ideas/crumb-connector-contract.md) | Rust, agent security | 175 h | Hard | Vivek Yadav / Ayushman Bhattacharya |
 | 6 | [Falera Simulator: FaleraOS and its CLI without a badge](ideas/oreo-badge-simulator.md) | Embedded, open hardware | 175 h | Intermediate | Ayushman Bhattacharya / Vivek Yadav |
 | 7 | [FaleraOS update trust: signed OTA and App Store](ideas/falera-update-trust.md) | Embedded security | 175 h | Hard | Ayushman Bhattacharya / Divyanshu Jha |
-| 8 | [LixBlogs Markdown converter: one round trip for every path](ideas/lixblogs-markdown-converter.md) | Content formats | 90 h | Intermediate | Divyanshu Jha / Vivek Yadav |
+| 8 | [LixBlogs Markdown converter: one round trip for every path](ideas/lixblogs-markdown-converter.md) | Content formats | 90 h | Intermediate | Divyanshu Jha / Souvik Das |
 
 This table is for reading on GitHub. The site builds its own table from the
 idea files, so if you change an idea, update this table in the same pull

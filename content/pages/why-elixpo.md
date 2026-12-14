@@ -6,7 +6,7 @@ lead: Short answers to the questions a Google Summer of Code reviewer is likely 
 tldr:
   - Elixpo has developed open source in public on GitHub ==since February 2024==.
   - The source code of all four participating codebases is ==licensed under the MIT License==.
-  - Three mentors, two administrators and a coordinator, for one planned contributor.
+  - Four mentors, two administrators and a coordinator, for one planned contributor.
   - Every answer below links the page or public record that supports it.
   - Contact: [gsoc@elixpo.com](mailto:gsoc@elixpo.com).
   - [Browse the eight project ideas](/ideas/).
@@ -45,7 +45,7 @@ See the [community and mentoring record](/about/#community-and-mentoring-record)
 
 ## Who mentors, and is there enough capacity?
 
-Three mentors, two organisation administrators (Ayushman Bhattacharya, lead,
+Four mentors, two organisation administrators (Ayushman Bhattacharya, lead,
 and Vivek Yadav) and a programme coordinator (Anwesha Chakraborty). In 2027
 we plan to mentor one contributor, so every accepted contributor gets two
 mentors' full attention: a primary and a backup mentor on

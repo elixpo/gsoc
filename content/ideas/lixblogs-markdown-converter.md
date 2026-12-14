@@ -6,7 +6,7 @@ theme: Content formats
 size_hours: 90
 difficulty: Intermediate
 primary_mentor: divyanshuj91
-backup_mentor: ez-vivek
+backup_mentor: dasouvik122005
 repository: https://github.com/elixpo/blogs.elixpo
 setup: https://github.com/elixpo/blogs.elixpo/blob/main/README.md
 summary: Replace the separate Markdown import and export paths in LixBlogs with one converter, proven by a round-trip fixture corpus that runs in npm test.

@@ -82,6 +82,18 @@ export const PEOPLE: Person[] = [
     bio: "Core contributor at Elixpo. Contributor to LixBlogs, LixSketch, Elixpo Mails, Elixpo Accounts and Elixpo Payouts, with merged pull requests across them. Reviews other contributors' pull requests. For Google Summer of Code, a mentor.",
     portfolio: "https://me.elixpo.com/divyanshu",
   },
+  {
+    name: "Souvik Das",
+    github: "dasouvik122005",
+    roles: ["Mentor"],
+    isMentor: true,
+    isPointOfContact: false,
+    email: null,
+    about: "Elixpo contributor to LixBlogs, LixSketch and Elixpo Mails.",
+    elixpoRole: null,
+    bio: "Contributor to LixBlogs, LixSketch and Elixpo Mails, with merged pull requests across them, including LixBlogs' command-line tests and its versioned JSON output, and keeping private-organisation posts out of RSS, tag pages and search. For Google Summer of Code, a mentor.",
+    portfolio: null,
+  },
 ];
 
 export const MENTORS = PEOPLE.filter((person) => person.isMentor);
