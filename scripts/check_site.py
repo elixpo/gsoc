@@ -79,9 +79,9 @@ def discussions_open() -> bool:
     return match.group(1) == "true"
 
 
-def whatsapp_url() -> str | None:
-    match = re.search(r"export const WHATSAPP_URL: string \| null = (null|\"([^\"]+)\");", Path("src/data/site.ts").read_text(encoding="utf-8"))
-    assert match, "Could not read WHATSAPP_URL from src/data/site.ts"
+def chat_url() -> str | None:
+    match = re.search(r"export const CHAT_URL: string \| null = (null|\"([^\"]+)\");", Path("src/data/site.ts").read_text(encoding="utf-8"))
+    assert match, "Could not read CHAT_URL from src/data/site.ts"
     return match.group(2)
 
 
@@ -90,9 +90,9 @@ DISCUSSIONS_NOTE_CLOSED = "GitHub Discussions for GSoC 2027 opens soon."
 DISCUSSIONS_NOTE_OPEN = "GitHub Discussions is where applicants introduce themselves, ask about the ideas and share warm-up results."
 # Pages that name the public channel; each must carry the wording that matches the switch.
 DISCUSSIONS_ROUTES = ["/contributor-guide/", "/warm-up/", "/faq/", "/contact/"]
-WHATSAPP_LABEL = "Quick chat (WhatsApp)"
-WHATSAPP_NOTE = "Joining shares your phone number with the group. The Code of Conduct applies. Technical questions and decisions go to GitHub Discussions so everyone can find them."
-WHATSAPP_ROUTES = ["/contact/", "/contributor-guide/"]
+CHAT_LABEL = "Chat (Discord)"
+CHAT_NOTE = "For quick help, with a channel per project and one for warm-ups. The Code of Conduct applies. Technical questions and decisions go to GitHub Discussions so everyone can find them."
+CHAT_ROUTES = ["/contact/", "/contributor-guide/"]
 # Wording that ties Discussions to Google's announcement; never used.
 DISCUSSIONS_WAITING = [re.compile(r"Discussions[^.]{0,80}\b(once|when|after) Google announces", re.I), re.compile(r"opens with the 2027 dates", re.I)]
 # Wording that presents Discussions as open now; checked in page text while the switch is false.
@@ -313,7 +313,7 @@ def check_site(site: Path, launched: bool) -> list[str]:
             errors.append(message)
 
     open_discussions = discussions_open()
-    whatsapp = whatsapp_url()
+    chat = chat_url()
 
     team = people()
     mentors = {handle: info for handle, info in team.items() if info["mentor"]}
@@ -424,11 +424,11 @@ def check_site(site: Path, launched: bool) -> list[str]:
             expect(DISCUSSIONS_NOTE_CLOSED in footer_text, f"{route}: footer lacks the note that GitHub Discussions opens soon")
             for pattern in DISCUSSIONS_AS_OPEN:
                 expect(not pattern.search(page.text), f"{route}: presents GitHub Discussions as open now ({pattern.pattern!r})")
-        if whatsapp:
-            expect(f'href="{html.escape(whatsapp)}"' in footer_source and WHATSAPP_LABEL in footer_text and WHATSAPP_NOTE in footer_text,
-                   f"{route}: footer lacks the WhatsApp link and its note")
+        if chat:
+            expect(f'href="{html.escape(chat)}"' in footer_source and CHAT_LABEL in footer_text and CHAT_NOTE in footer_text,
+                   f"{route}: footer lacks the Discord link and its note")
         else:
-            expect("WhatsApp" not in page.text, f"{route}: mentions WhatsApp, but WHATSAPP_URL is null")
+            expect("Discord" not in page.text, f"{route}: mentions Discord, but CHAT_URL is null")
 
         if route == "/404.html":
             expect("noindex" in robots_meta, "404 page must be noindex")
@@ -665,7 +665,7 @@ def check_site(site: Path, launched: bool) -> list[str]:
         expect("What this record does not show" not in text, "/about/: the removed self-critique section is back")
         expect("How Elixpo uses automation" in text and "elixpoo" in text, "/about/: 'How Elixpo uses automation' section (the elixpoo agent) missing")
         expect("Outside contributors in the participating projects" in text, "/about/: 'Outside contributors in the participating projects' section missing")
-    # The public channel: wording on the pages that name it follows DISCUSSIONS_OPEN; WhatsApp is only ever secondary
+    # The public channel: wording on the pages that name it follows DISCUSSIONS_OPEN; Discord is only ever secondary
     for route in DISCUSSIONS_ROUTES:
         if route in parsed:
             text = parsed[route].text
@@ -673,9 +673,9 @@ def check_site(site: Path, launched: bool) -> list[str]:
                 expect(DISCUSSIONS_NOTE_OPEN in text and f'href="{DISCUSSIONS_URL}"' in raw[route], f"{route}: must point applicants to GitHub Discussions (DISCUSSIONS_OPEN is true)")
             else:
                 expect(DISCUSSIONS_NOTE_CLOSED.rstrip(".") in text, f"{route}: must say GitHub Discussions for GSoC 2027 opens soon")
-    for route in WHATSAPP_ROUTES:
-        if route in parsed and whatsapp:
-            expect(WHATSAPP_LABEL in parsed[route].text and WHATSAPP_NOTE in parsed[route].text, f"{route}: WhatsApp link or its note missing")
+    for route in CHAT_ROUTES:
+        if route in parsed and chat:
+            expect(CHAT_LABEL in parsed[route].text and CHAT_NOTE in parsed[route].text, f"{route}: Discord link or its note missing")
     for route in idea_routes:
         if route in parsed:
             text = parsed[route].text
