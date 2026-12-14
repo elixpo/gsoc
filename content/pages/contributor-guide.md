@@ -146,7 +146,7 @@ next:
 
 {{discussions}}
 
-<!-- shared: whatsapp -->
+<!-- shared: chat -->
 
 If you have not received a reply within 48 hours on weekdays, send a reminder
 in the same thread.

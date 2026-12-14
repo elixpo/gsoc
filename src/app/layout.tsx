@@ -4,9 +4,9 @@ import Image from "next/image";
 import Link from "next/link";
 import "./globals.css";
 import {
-  WHATSAPP_LABEL,
-  WHATSAPP_NOTE,
-  WHATSAPP_URL,
+  CHAT_LABEL,
+  CHAT_NOTE,
+  CHAT_URL,
   CODE_OF_CONDUCT_URL,
   CONTACT_EMAIL,
   DISCUSSIONS_LINK_LABEL,
@@ -183,12 +183,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                       </li>
                     ))
                   : null}
-                {WHATSAPP_URL ? (
+                {CHAT_URL ? (
                   <li>
-                    <a href={WHATSAPP_URL} rel="noopener">
-                      {WHATSAPP_LABEL}
+                    <a href={CHAT_URL} rel="noopener">
+                      {CHAT_LABEL}
                     </a>
-                    <small className="footer-whatsapp-note"> {WHATSAPP_NOTE}</small>
+                    <small className="footer-chat-note"> {CHAT_NOTE}</small>
                   </li>
                 ) : null}
                 <li>

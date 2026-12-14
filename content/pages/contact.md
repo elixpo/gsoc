@@ -26,7 +26,7 @@ next:
 
 {{discussions}}
 
-<!-- shared: whatsapp -->
+<!-- shared: chat -->
 
 Mentors aim to reply within 48 hours on weekdays. Questions about Elixpo's
 application are handled by the organisation administrators, Ayushman
