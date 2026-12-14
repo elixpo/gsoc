@@ -61,6 +61,14 @@ export const AGREEMENTS: Agreement[] = [
     status: "awaiting-signature",
     signedOn: null,
   },
+  {
+    github: "dasouvik122005",
+    roles: ["Mentor"],
+    title: "Mentor commitment, GSoC 2027",
+    document: "/agreements/dasouvik122005-gsoc-2027-commitment.pdf",
+    status: "awaiting-signature",
+    signedOn: null,
+  },
 ];
 
 /** True once every organiser and mentor has signed; pages word the commitment from this, never by hand. */
