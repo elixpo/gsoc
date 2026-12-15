@@ -41,6 +41,8 @@ instructions and contribution guidelines. Small fixes, tests and
 documentation are welcome at any time. If you plan to apply, the
 [Get involved guide](/contributor-guide/) explains how to start.
 
+<!-- shared: chat -->
+
 ## Rules that apply
 
 - Follow the [Code of Conduct](/code-of-conduct/) in every Elixpo space.
