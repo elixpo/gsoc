@@ -91,7 +91,7 @@ DISCUSSIONS_NOTE_OPEN = "GitHub Discussions is where applicants introduce themse
 # Pages that name the public channel; each must carry the wording that matches the switch.
 DISCUSSIONS_ROUTES = ["/contributor-guide/", "/warm-up/", "/faq/", "/contact/"]
 CHAT_LABEL = "Chat (Discord)"
-CHAT_NOTE = "For quick help, with a channel per project and one for warm-ups. The Code of Conduct applies. Technical questions and decisions go to GitHub Discussions so everyone can find them."
+CHAT_NOTE = "For quick help, with a channel per project and one for warm-ups; post a pull request in #review-requests when it is ready. The Code of Conduct applies. Technical questions and decisions go to GitHub Discussions so everyone can find them."
 CHAT_ROUTES = ["/contact/", "/contributor-guide/"]
 # Wording that ties Discussions to Google's announcement; never used.
 DISCUSSIONS_WAITING = [re.compile(r"Discussions[^.]{0,80}\b(once|when|after) Google announces", re.I), re.compile(r"opens with the 2027 dates", re.I)]
