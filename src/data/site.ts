@@ -71,8 +71,8 @@ export const CHANNEL_FACTS: Record<string, string> = {
 export const CHAT_URL: string | null = "https://discord.gg/j22vEqEy4b";
 export const CHAT_LABEL = "Chat (Discord)";
 export const CHAT_NOTE =
-  "For quick help, with a channel per project and one for warm-ups. The Code of Conduct applies. Technical questions and decisions go to GitHub Discussions so everyone can find them.";
-/** Shown on /contact/ and in the contributor guide with `<!-- shared: chat -->`; empty while CHAT_URL is null. */
+  "For quick help, with a channel per project and one for warm-ups; post a pull request in #review-requests when it is ready. The Code of Conduct applies. Technical questions and decisions go to GitHub Discussions so everyone can find them.";
+/** Shown on /contact/, /warm-up/, /contributing/ and in the contributor guide with `<!-- shared: chat -->`; empty while CHAT_URL is null. */
 export const CHAT_MARKDOWN = CHAT_URL ? `**${CHAT_LABEL}:** [join the server](${CHAT_URL}). ${CHAT_NOTE}` : "";
 export const CODE_OF_CONDUCT_URL = "https://github.com/elixpo/elixpo/blob/main/CODE_OF_CONDUCT.md";
 export const GSOC_TIMELINE_URL = "https://developers.google.com/open-source/gsoc/timeline";

@@ -280,3 +280,5 @@ documentation.
 {{write-to}} with the project, the command you ran and its full output.
 {{discussions}} A defect in a project's setup also belongs in an issue in
 that repository.
+
+<!-- shared: chat -->
