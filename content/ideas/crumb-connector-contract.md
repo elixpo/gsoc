@@ -26,12 +26,18 @@ related_issues:
 
 Crumb is Elixpo's self-hosted Rust agent harness: 29 crates, over 700
 tests, and packaged in Debian. Skills already have a signed, verified
-manifest with a conformance test. External accounts do not have one: GitHub
-access is hand-written native tools, and MCP servers are unscoped.
+manifest with a conformance test. Crumb now reaches outside accounts through
+remote MCP servers: OAuth sign-in, tokens kept in the OS keyring
+([#451](https://github.com/elixpo/crumb.elixpo/pull/451)), GitHub sign-in by
+device flow ([#500](https://github.com/elixpo/crumb.elixpo/pull/500)), and an
+approval prompt before remote tools run
+([#420](https://github.com/elixpo/crumb.elixpo/pull/420)). The native GitHub
+tools still exist alongside them.
 
-There is no versioned contract for declaring scopes, storing and revoking
-credentials, separating read approval from write approval, or proving that a
-connector behaves correctly. The earlier connector plans, linked under
+That is the plumbing, not the guarantee. There is still no versioned contract
+for declaring what a connector may do, no split between read approval and
+write approval, and no way to prove that a connector does only what it
+declares. The earlier connector plans, linked under
 Material and since closed, said not to implement connectors until that
 contract was stable.
 
@@ -51,19 +57,20 @@ contract makes that guarantee explicit and unblocks the planned connectors.
   the user must approve.
 - An offline conformance kit proves, without secrets or network access,
   that a connector does only what it declares.
-- The GitHub tools become the first connector on the contract, as the
-  reference for the planned connectors.
+- The GitHub connector (the GitHub MCP server and the native GitHub tools)
+  becomes the reference on the contract for every later connector.
 
 ## Stretch goals
 
 - A second reference connector (storage, #31).
-- Wrapping MCP servers as connectors.
+- Declaring scopes and effects at `crumb mcp add` time for any remote
+  MCP server.
 - A `crumb connector doctor` command.
 
 ## Out of scope
 
-- Email and calendar connectors.
-- OAuth app registration.
+- New connectors beyond the GitHub reference.
+- OAuth sign-in and keyring storage themselves; they already exist.
 - Marketplace UI.
 - New LLM providers.
 - Sandboxing the processes connectors start; that is the
@@ -73,8 +80,8 @@ contract makes that guarantee explicit and unblocks the planned connectors.
 
 - The connector manifest declares scopes and an effects classification, and
   the existing marketplace crate validates it.
-- Credentials live in the OS keyring, never in plain text, and read approval
-  is separate from write approval in Crumb's approval flow.
+- Read approval is separate from write approval in Crumb's approval flow,
+  and revoked or expired tokens fail closed.
 - The kit uses fake HTTP servers, recorded fixtures and the existing mock LLM
   provider, and covers scope enforcement, fail-closed handling of revoked or
   expired tokens, redaction and cancellation.

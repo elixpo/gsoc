@@ -18,8 +18,8 @@ skills:
 related_issues:
   - "326 Crumb Sandbox: one capability policy for everything an agent spawns"
   - "296 Sandbox agent shell commands on Linux (Landlock write confinement)"
-  - "328 Document every process Crumb spawns, and how each is confined"
-  - "330 Test that external MCP servers start with a cleared environment"
+  - "488 macOS sandbox for agent commands (reserved for this idea)"
+  - "489 Outbound network allowlist for agent shell commands (reserved for this idea)"
   - "329 evals/run.py: list scenarios without running them"
 ---
 
@@ -33,12 +33,14 @@ servers, skills, hooks and delegated agent work.
 Only agent shell commands are confined today. On Linux, a Landlock ruleset
 limits their writes to the workspace, temporary folders and the usual
 toolchain caches (`crates/crumb-tools/src/sandbox.rs`,
-[#296](https://github.com/elixpo/crumb.elixpo/issues/296)); every path stays
-readable. External MCP servers start with a cleared environment but no limits
+[#296](https://github.com/elixpo/crumb.elixpo/issues/296)). Credential stores are hidden and token variables are removed from their
+environment ([#499](https://github.com/elixpo/crumb.elixpo/pull/499));
+every other path stays readable. External MCP servers start with a cleared environment but no limits
 on files or network. There is no network policy, and nothing on macOS or
 Windows. Those parts are reserved for this project: maintainers will not build
-network rules, Seatbelt support or confinement beyond shell commands before
-the programme.
+network rules (#489), Seatbelt support (#488) or confinement beyond shell
+commands before the programme. The list of every process Crumb spawns is in
+`docs/reference/spawned-processes.md`.
 
 Agent CLIs such as Codex already pair Landlock and seccomp on Linux with
 Seatbelt profiles on macOS, and that is prior art to study. What Crumb needs
@@ -80,7 +82,7 @@ network rules and the full escape suite.
 ## How success is measured
 
 - The policy format is documented and versioned, and every spawn site listed
-  in #328 goes through it.
+  in `docs/reference/spawned-processes.md` goes through it.
 - On Linux, MCP servers and skills run confined, and network access is denied
   unless approved, including UDP and DNS.
 - For 350 hours: the same policy is enforced on macOS through Seatbelt.

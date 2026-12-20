@@ -17,7 +17,7 @@ skills:
   - Playwright
 related_issues:
   - "213 Canvas accessibility baseline"
-  - "152 Accessibility audit: toolbar, More-tools flyout and menus"
+  - "244 Accessible canvas scene model (merged)"
 ---
 
 ## Description
@@ -25,16 +25,21 @@ related_issues:
 LixSketch's infinite canvas is SVG drawn with rough.js. The toolbar and menus
 are accessible, but the canvas is not. Once a shape is selected with the
 mouse, some keyboard commands already work: arrow-key nudging, layer order and
-label editing (`packages/lixsketch/src/core/CanvasCommands.js`). But shapes
-cannot be reached or selected from the keyboard, nothing on the canvas has a
-role or a focus order, nothing is announced to screen readers, and there is
-no way to connect shapes without a mouse.
+label editing (`packages/lixsketch/src/core/CanvasCommands.js`).
+
+A first step has landed:
+[#244](https://github.com/elixpo/sketch.elixpo/pull/244) added a tested
+accessible scene model (`packages/lixsketch/src/core/SceneAccessibilityModel.js`:
+names, roles, frame and arrow relationships, reading order) and a baseline
+(`docs/accessibility-canvas-baseline.md`). It is not connected to the canvas
+yet. Shapes still cannot be reached or selected from the keyboard, the canvas
+has no focus order, nothing on it is announced to screen readers, and there
+is no way to connect shapes without a mouse.
 
 This fails WCAG success criteria 2.1.1, 2.4.3, 2.4.7, 4.1.2 and 4.1.3.
-Shapes already have IDs, types, labels, frames and arrow bindings, so an
-accessible model can be layered on without a rewrite. Excalidraw and tldraw
-have each approached keyboard and screen-reader access on a canvas; a
-proposal should compare them. The accessible shape tree here and the agent
+The project is to wire that model into the canvas, not to write it again: a
+proposal should build on the baseline and say how focus, ARIA and
+announcements will follow the model as the scene changes. The scene model here and the agent
 scene model in [LixSketch collaborative agent
 editing](/ideas/lixsketch-agent-editing/) describe the same scene, so a
 proposal should also say where they can share code.
@@ -53,7 +58,7 @@ and adds automated tests so that it stays usable.
 
 ## Stretch goals
 
-- A command palette.
+- Keyboard access to the command palette for canvas actions.
 - A text outline view of a diagram.
 - A high-contrast theme.
 
@@ -81,8 +86,9 @@ and adds automated tests so that it stays usable.
 2. Attempt to draw and connect three shapes using only the keyboard, then with
    a screen reader. Record each point at which you cannot continue, then
    {{warm-up-results}}.
-3. Locate where shapes are created and rendered in `packages/lixsketch/src/`,
-   and how a shape's ID, label and bindings are stored.
+3. Read `packages/lixsketch/src/core/SceneAccessibilityModel.js` and the
+   baseline in `docs/accessibility-canvas-baseline.md`, then find where shapes
+   are rendered in `packages/lixsketch/src/` and where the model would hook in.
 4. Take an [open, unassigned issue labelled `warm-up`](https://github.com/elixpo/sketch.elixpo/issues?q=is%3Aissue+is%3Aopen+label%3Awarm-up+no%3Aassignee) in LixSketch, open a pull request, and respond to review
    until it is merged or closed. Don't open a pull request that implements
    this idea itself before the programme: discuss designs on #213 instead.
@@ -110,4 +116,6 @@ and adds automated tests so that it stays usable.
   start to finish.
 - **CI**: tests that run automatically on every proposed change.
 - **Command palette**: a search box that lets you run any command by typing
-  its name.
+  its name. LixSketch already has one.
+- **Scene model**: a description of the shapes on the canvas and how they
+  relate, kept separate from how they are drawn.
