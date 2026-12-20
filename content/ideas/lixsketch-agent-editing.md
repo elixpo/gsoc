@@ -18,8 +18,8 @@ skills:
   - Test design
 related_issues:
   - "235 LixSketch collaborative agent editing: rebase, diffs and a diagram benchmark"
-  - "237 Estimate MCP text bounds instead of a fixed box"
-  - "224 mcp-file-store test fails on Windows (POSIX permission check)"
+  - "237 Estimate MCP text bounds instead of a fixed box (done)"
+  - "224 mcp-file-store test fails on Windows (done)"
 ---
 
 ## Description

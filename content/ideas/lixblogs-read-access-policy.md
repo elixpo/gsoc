@@ -20,7 +20,7 @@ skills:
 related_issues:
   - "559 LixBlogs Access Policy: one read rule for every route, checked by a conformance harness"
   - "636 Test the edge cases of redactSecretBlogAuthor"
-  - "637 Test the alias checks in publicBlogVisibilityWhere"
+  - "637 Test the alias checks in publicBlogVisibilityWhere (done)"
   - "507 Popular tags count drafts, trashed, and secret posts"
   - "510 Collab status endpoint exposes draft editor identity without permission"
   - "511 Blog collaborator list is readable for any draft by any signed-in user"
@@ -35,17 +35,21 @@ related_issues:
 ## Description
 
 LixBlogs decides who can read a post, draft, secret post or
-private-organisation item separately in each of its 135 API routes. The same
+private-organisation item separately in each of its 138 API routes. The same
 SQL visibility filters are copied across many of them, and there is no shared
-`canRead` rule.
+`canRead` rule. A first step landed in
+[#615](https://github.com/elixpo/blogs.elixpo/pull/615): `lib/readAccess.js`
+holds the public-search filter and secret-author redaction, but only search
+uses it, and `lib/indexability.js` defines public visibility separately.
 
 In October 2026 an outside contributor reported a cluster of privacy
 defects caused by that duplication (#507, #510–#512 and #515–#519, linked
 under Material). They are fixed on `main`, route by route, in
 [#535](https://github.com/elixpo/blogs.elixpo/pull/535)–[#537](https://github.com/elixpo/blogs.elixpo/pull/537), [#548](https://github.com/elixpo/blogs.elixpo/pull/548) and
 [#549](https://github.com/elixpo/blogs.elixpo/pull/549), and contributors keep
-fixing similar cases one route at a time. Nothing keeps them fixed: today's
-tests check SQL text or use a hand-written schema, not the real routes. This
+fixing similar cases one route at a time. Nothing keeps them fixed: some
+tests call route handlers with a stubbed database, but none run them against
+a schema built from `migrations/`. This
 project builds the guard that keeps them fixed, as proposed in
 [#559](https://github.com/elixpo/blogs.elixpo/issues/559).
 

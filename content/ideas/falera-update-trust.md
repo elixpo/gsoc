@@ -50,7 +50,8 @@ TUF and Uptane.
   targets and timestamp metadata, expiry, protection against freeze attacks
   and a path to rotate keys, written up and reviewed before the midterm.
 - An on-badge verifier, chosen and benchmarked, that covers OTA updates, App
-  Store installs and the `falera` CLI's install path.
+  Store installs and the `falera` CLI's install path, including the live
+  link's `apps install` once [#180](https://github.com/elixpo/falera/pull/180) lands.
 - Signing built into the release tooling, with host tests that prove
   tampered, replayed, frozen, expired and wrongly signed metadata is refused.
 

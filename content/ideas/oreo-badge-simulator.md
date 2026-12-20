@@ -19,8 +19,6 @@ skills:
   - Basic embedded knowledge
 related_issues:
   - "64 Falera Simulator: run FaleraOS and the falera CLI end to end without a badge"
-  - "67 List the modules that import hardware directly"
-  - "227 Read the battery through api.py in home.py"
   - "196 Colors palette, store capacity guard and shared scrollbar (from sea-deep's simulator prototype)"
 ---
 
@@ -29,12 +27,15 @@ related_issues:
 Falera is an open MicroPython OS and hardware platform for an ESP32-S3 badge.
 Its command-line tool, `falera` (the `falera-cli` package), finds the badge
 over USB and installs apps, pushes and pulls files, sets the owner's profile
-and sends files to the Transfer app. It talks to the badge only through one
-transport, `SerialLink` in `cli/oreo_cli/transport.py`, which drives
+and sends files to the Transfer app. On `main` it talks to the badge through
+one transport, `SerialLink` in `cli/oreo_cli/transport.py`, which drives
 MicroPython's raw REPL using the methods `open`, `enter`, `exec`, `restart`,
-`close`, `interrupt`, `mount` and `friendly`.
+`close`, `interrupt`, `mount` and `friendly`. A resident live link
+(`oreoOS/livelink.py`, on the `pcb-bringup` branch in
+[#180](https://github.com/elixpo/falera/pull/180)) will answer most commands
+without restarting the badge; the simulator must serve both.
 
-The project has about 600 host tests for the OS and about 350 for the CLI.
+The project has about 700 host tests for the OS and about 370 for the CLI.
 `cli/tests/fake.py` and `cli/tests/test_contract.py` already run the CLI's
 code snippets in CPython against the real OS modules. What has never happened
 is running them on a real MicroPython runtime, over the real raw-REPL
@@ -78,8 +79,8 @@ deterministic clock and building or stubbing the C usermods.
 
 ## Out of scope
 
-- Routing every module through `oreoOS/api.py`. That refactor is warm-up
-  work (#67, #227), not part of this project.
+- Routing every module through `oreoOS/api.py`. That refactor was warm-up
+  work (#67, #227, now done), not part of this project.
 - Cycle-accurate ESP32 emulation.
 - Bluetooth and BLE emulation.
 - Changes to the RV565 format.
