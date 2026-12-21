@@ -684,7 +684,7 @@ def check_site(site: Path, launched: bool) -> list[str]:
     for route in ("/mentors/", "/operations/"):
         if route in parsed:
             text = parsed[route].text
-            expect("Capacity and cover" in text and "GATE" in text and "Vivek Yadav" in text,
+            expect("Capacity and cover" in text and "Who covers" in text and "Vivek Yadav" in text,
                    f"{route}: 'Capacity and cover' statement (src/data/site.ts CAPACITY_COVER_MARKDOWN) missing")
     if "/ai-policy/" in raw:
         expect('href="/about/#how-elixpo-uses-automation"' in raw["/ai-policy/"], "/ai-policy/: link to /about/#how-elixpo-uses-automation missing")

@@ -24,10 +24,10 @@ next:
 2. **Backup mentor** Knows the same project, joins reviews and steps in
    whenever the primary mentor is away, so the contributor always has
    support.
-3. **Organisation administrators** Ayushman Bhattacharya (lead) and Vivek
-   Yadav manage Elixpo's application, deadlines and communication with
+3. **Organisation administrators** **Ayushman Bhattacharya** (lead) and
+   **Vivek Yadav** manage Elixpo's application, deadlines and communication with
    Google, and handle any concern a contributor raises.
-4. **Programme coordinator** Anwesha Chakraborty answers programme questions
+4. **Programme coordinator** **Anwesha Chakraborty** answers programme questions
    sent to gsoc@elixpo.com and organises community sessions. She does not
    mentor or review code.
 
