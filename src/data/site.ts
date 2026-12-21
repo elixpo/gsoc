@@ -143,8 +143,8 @@ export const CONFIG_ACCESS_MARKDOWN = [
  */
 export const CAPACITY_COVER_HEADING = "Capacity and cover";
 export const CAPACITY_COVER_MARKDOWN = [
-  "- **February 2027.** Ayushman Bhattacharya, the lead organisation administrator, sits the GATE examination in February 2027. He is also a maintainer of [Pollinations](https://github.com/pollinations/pollinations) and a proposed mentor in its own application to Google Summer of Code 2027.",
-  "- **Who covers.** During that period Vivek Yadav, organisation administrator, covers deadlines and communication with Google, and the backup mentor on each of Ayushman's ideas answers questions and reviews pull requests.",
+  "- **Other commitments.** Ayushman Bhattacharya, the lead organisation administrator, is also a maintainer of [Pollinations](https://github.com/pollinations/pollinations) and a proposed mentor in its own application to Google Summer of Code 2027.",
+  "- **Who covers.** Whenever Ayushman is unavailable, Vivek Yadav, organisation administrator, covers deadlines and communication with Google, and the backup mentor on each of Ayushman's ideas answers questions and reviews pull requests.",
   "- **Two mentors per contributor.** Every contributor has a primary and a backup mentor, so no project depends on one person.",
   "- **Backup mentors prepare.** Each backup mentor commits to ramping up in their idea's codebase before the programme starts: setting it up, reading the code the idea touches and reviewing pull requests there.",
 ].join("\n");

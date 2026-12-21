@@ -388,7 +388,8 @@ mark { padding:0 .12em; color:inherit; background:linear-gradient(100deg,rgba(25
 .roles-overview .prose ol > li + li { border-left:1px solid var(--line); }
 .roles-overview .prose ol > li:first-child { padding-left:0; }
 .roles-overview .prose ol > li p, .roles-overview .prose ol > li { line-height:1.55; }
-.roles-overview .prose ol strong { display:block; margin:.55rem 0 .4rem; color:var(--ink); font:400 1.6rem/1 var(--font-display); text-transform:uppercase; letter-spacing:.01em; }
+.roles-overview .prose ol > li > strong:first-child, .roles-overview .prose ol > li > p:first-child > strong:first-child { display:block; margin:.55rem 0 .4rem; color:var(--ink); font:400 1.6rem/1 var(--font-display); text-transform:uppercase; letter-spacing:.01em; }
+.roles-overview .prose ol > li strong:not(:first-child) { color:var(--ink); font-weight:700; }
 .mentor-rows { margin:0; padding:0; list-style:none; border-top:1px solid var(--ink); }
 .mentor-rows > li { border-bottom:1px solid var(--line); }
 .mentor-row { display:grid; grid-template-columns:minmax(16rem,1fr) minmax(0,1.7fr) minmax(14rem,.9fr); gap:var(--space-3) clamp(1.5rem,3vw,3rem); padding:var(--space-4) 0; }
@@ -460,6 +461,9 @@ a.link-chip:hover { border-color:var(--ink); background:var(--white); }
 .footer-display { margin:0; text-transform:uppercase; font:400 clamp(2.75rem,1.6rem + 3.6vw,5.4rem)/.88 var(--font-display); letter-spacing:-.03em; }
 .footer-contact { max-width:30rem; }
 .footer-contact-label { margin:0 0 .5rem; color:#9fb1a6; font:650 .75rem/1.4 var(--font-mono); letter-spacing:.13em; text-transform:uppercase; }
+.site-footer a.footer-discord { display:inline-flex; align-items:center; gap:.6rem; min-height:48px; margin-top:1rem; padding:.7rem 1.25rem; border-radius:999px; background:#5865f2; color:#fff; font-weight:650; text-decoration:none; transition:background .15s ease, transform .15s ease; }
+.site-footer a.footer-discord:hover { background:#4752c4; color:#fff; transform:translateY(-1px); }
+.site-footer a.footer-discord:focus-visible { outline:2px solid #fff; outline-offset:3px; }
 .footer-contact-note { margin:.75rem 0 0; color:#b8c4bc; }
 .copy-email { display:inline-flex; flex-wrap:wrap; align-items:center; gap:.5rem; }
 .site-footer .copy-email-link { min-height:48px; display:inline-flex; align-items:center; padding:.7rem 1.3rem; border-radius:999px; background:var(--white); color:var(--ink); font-weight:700; font-size:var(--text-base); text-decoration:none; overflow-wrap:anywhere; }

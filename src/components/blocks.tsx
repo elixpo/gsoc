@@ -1,9 +1,19 @@
 import Link from "next/link";
 import type { Idea } from "@/lib/content";
+import type { Person } from "@/data/people";
 import { CAPACITY_STATEMENT, DISCUSSIONS_OPEN, discussionUrl, GSOC_LOGO, GSOC_LOGO_LABEL, siteMapEntry, START_THREADS } from "@/data/site";
 import { jsonLd } from "@/lib/seo";
 
 /** Render one or more JSON-LD objects, each in its own script tag. */
+/** A person's name linking to their GitHub profile. */
+export function MentorLink({ person }: { person: Person }) {
+  return (
+    <a href={`https://github.com/${person.github}`} title={`@${person.github} on GitHub`}>
+      {person.name}
+    </a>
+  );
+}
+
 export function JsonLd({ data }: { data: object | object[] }) {
   const items = Array.isArray(data) ? data : [data];
   return (
@@ -330,8 +340,8 @@ export function IdeaTable({ ideas, headingId }: { ideas: Idea[]; headingId: stri
               <td>{idea.theme}</td>
               <td>{sizeLabel(idea.sizeHours)}</td>
               <td>{idea.difficulty}</td>
-              <td>{idea.primaryMentor.name}</td>
-              <td>{idea.backupMentor.name}</td>
+              <td><MentorLink person={idea.primaryMentor} /></td>
+              <td><MentorLink person={idea.backupMentor} /></td>
             </tr>
           ))}
         </tbody>
@@ -365,7 +375,7 @@ export function IdeaCards({ ideas }: { ideas: Idea[] }) {
               <div>
                 <dt>Mentors</dt>
                 <dd>
-                  {idea.primaryMentor.name} (primary), {idea.backupMentor.name} (backup)
+                  <MentorLink person={idea.primaryMentor} /> (primary), <MentorLink person={idea.backupMentor} /> (backup)
                 </dd>
               </div>
             </dl>
