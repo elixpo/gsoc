@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { HeroCard, HeroGeometry, nextLinks, PageStart, RoleChips, ScrollCue, sizeLabel, Tldr, WhatNext } from "@/components/blocks";
+import { HeroCard, HeroGeometry, MentorLink, nextLinks, PageStart, RoleChips, ScrollCue, sizeLabel, Tldr, WhatNext } from "@/components/blocks";
 import { escapeHtml, getIdea, IDEAS, neighbours, projectAnchor, projectOf, type Idea, type IdeaSection } from "@/lib/content";
 import { CONFIG_ACCESS_ANCHOR, CONTACT_EMAIL, discussionUrl, IDEA_DISCUSSIONS, DISCUSSIONS_NOTE_SHORT, DISCUSSIONS_OPEN, DISCUSSIONS_URL, RESPONSE_EXPECTATION, SETUP_NOTE } from "@/data/site";
 import { absoluteUrl, jsonLd, pageMetadata } from "@/lib/seo";
@@ -137,8 +137,8 @@ export default async function IdeaPage({ params }: Props) {
           facts={[
             { label: "Size", value: sizeLabel(idea.sizeHours) },
             { label: "Difficulty", value: idea.difficulty },
-            { label: "Primary mentor", value: idea.primaryMentor.name },
-            { label: "Backup mentor", value: idea.backupMentor.name },
+            { label: "Primary mentor", value: <MentorLink person={idea.primaryMentor} /> },
+            { label: "Backup mentor", value: <MentorLink person={idea.backupMentor} /> },
             { label: "Codebase", value: <Link href={`/projects/#${project.slug}`}>{project.name}</Link> },
             { label: "Repository", value: <a href={idea.repository}>{idea.repositoryName}</a> },
             { label: "Product site", value: <a href={project.homepage}>{project.homepage.replace("https://", "")}</a> },
