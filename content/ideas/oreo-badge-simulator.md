@@ -1,7 +1,7 @@
 ---
 title: "Falera Simulator: FaleraOS and its CLI without a badge"
 slug: oreo-badge-simulator
-order: 6
+order: 1
 theme: Embedded, open hardware
 size_hours: 175
 difficulty: Intermediate
@@ -30,10 +30,10 @@ over USB and installs apps, pushes and pulls files, sets the owner's profile
 and sends files to the Transfer app. On `main` it talks to the badge through
 one transport, `SerialLink` in `cli/oreo_cli/transport.py`, which drives
 MicroPython's raw REPL using the methods `open`, `enter`, `exec`, `restart`,
-`close`, `interrupt`, `mount` and `friendly`. A resident live link
-(`oreoOS/livelink.py`, on the `pcb-bringup` branch in
-[#180](https://github.com/elixpo/falera/pull/180)) will answer most commands
-without restarting the badge; the simulator must serve both.
+`close`, `interrupt`, `mount` and `friendly`. The project targets that
+transport as it is on `main`. A resident live link (`oreoOS/livelink.py`, on
+the `pcb-bringup` branch in [#180](https://github.com/elixpo/falera/pull/180),
+not yet merged) is a stretch goal, not a dependency.
 
 The project has about 700 host tests for the OS and about 370 for the CLI.
 `cli/tests/fake.py` and `cli/tests/test_contract.py` already run the CLI's
@@ -75,6 +75,7 @@ deterministic clock and building or stubbing the C usermods.
   simulator. The `rv565` package on PyPI already decodes them in Python.
 - A fake IR bus connecting two simulator instances.
 - Wi-Fi and HTTP mocks for the App Store, OTA updates and weather.
+- Serving the live link (#180) as well, once it is on `main`.
 - A web-canvas build.
 
 ## Out of scope
@@ -92,15 +93,41 @@ deterministic clock and building or stubbing the C usermods.
   button input.
 - `falera` connects to the simulator over a pty, and push, pull, profile,
   transfer and app install pass against it in CI with no hardware.
-- The first design question is answered in writing before the midterm:
+- The first design question is answered in writing before coding starts:
   whether the unix port's REPL can serve raw REPL and raw-paste as it is, or
-  needs a bridge.
+  needs a bridge. If the unix port cannot, a small CPython bridge that relays
+  raw-REPL frames to it is the agreed fallback.
 - Extended version (350 hours): a windowed backend, golden-frame tests that reuse the
   framebuffer capture behind `falera screenshot`, mpremote `mount`, a
   deterministic clock, and the C usermods (`firmware/usermods/oreo_ir`,
   `oreo_rv565`) built for the unix port or stubbed.
 - A new contributor goes from `falera new` to the app running in the
   simulator, following the documentation alone.
+
+## Milestones
+
+1. **Design document (weeks 1–2).** Decide whether the unix port's REPL can
+   serve raw REPL and raw-paste, where the hardware shim's boundary is, and
+   how resets behave. Deliverables: `docs/SIMULATOR.md` and a probe script.
+   Done when the mentors approve it on #64 and the probe's output is logged.
+2. **Unix-port runtime and hardware shim (weeks 3–5).** Stand-ins for the
+   display, buttons, IMU, power and Wi-Fi, running headless, with scripted
+   button input. Done when FaleraOS boots and every app that needs no radio
+   starts and responds to a scripted input sequence in a test.
+3. **Raw-REPL bridge (weeks 5–7).** A pty endpoint that handles raw REPL,
+   raw-paste, Ctrl-C and Ctrl-D, and soft and hard resets. Done when an
+   unmodified `SerialLink` (`enter`, `exec`, `restart`, `interrupt`) passes a
+   simulator transport test.
+4. **`falera` flows in CI (weeks 7–10).** End-to-end tests for push, pull,
+   profile, transfer and app install, and a CI job that runs them. Done when
+   all five pass in CI with no hardware, in under 10 minutes.
+5. **Develop without a badge (weeks 10–12).** A contributor guide section and
+   clean-up. Done when a mentor goes from `falera new` to the app running in
+   the simulator using only the documentation.
+
+Extended version (350 hours) adds two milestones: a windowed backend with
+golden-frame tests; and mpremote `mount`, a deterministic clock, and the C
+usermods built for the unix port or stubbed.
 
 ## Warm-up tasks
 

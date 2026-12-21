@@ -50,14 +50,12 @@ Everything in this programme is built around that path:
 
 | # | Idea | Project | Theme | Size | Difficulty |
 |---|---|---|---|---|---|
-| 1 | [LixBlogs Access Policy: one read rule for every route](https://gsoc.elixpo.com/ideas/lixblogs-read-access-policy/) | LixBlogs | Security | 350 h (175 h core) | Hard |
-| 2 | [Accessible LixSketch canvas](https://gsoc.elixpo.com/ideas/accessible-lixsketch-canvas/) | LixSketch | Accessibility | 175 h | Intermediate |
-| 3 | [LixSketch collaborative agent editing](https://gsoc.elixpo.com/ideas/lixsketch-agent-editing/) | LixSketch | Agents, collaboration | 175 h | Intermediate |
-| 4 | [Crumb Sandbox: one policy for everything an agent runs](https://gsoc.elixpo.com/ideas/crumb-sandbox/) | Crumb | Rust, agent security | 350 h (175 h core) | Hard |
-| 5 | [Crumb connector contract and offline conformance kit](https://gsoc.elixpo.com/ideas/crumb-connector-contract/) | Crumb | Rust, agent security | 175 h | Hard |
-| 6 | [Falera Simulator: FaleraOS and its CLI without a badge](https://gsoc.elixpo.com/ideas/oreo-badge-simulator/) | Falera | Embedded, open hardware | 175 h | Intermediate |
-| 7 | [FaleraOS update trust: signed OTA and App Store](https://gsoc.elixpo.com/ideas/falera-update-trust/) | Falera | Embedded security | 175 h | Hard |
-| 8 | [LixBlogs Markdown converter: one round trip for every path](https://gsoc.elixpo.com/ideas/lixblogs-markdown-converter/) | LixBlogs | Content formats | 90 h | Intermediate |
+| 1 | [Falera Simulator: FaleraOS and its CLI without a badge](https://gsoc.elixpo.com/ideas/oreo-badge-simulator/) | Falera | Embedded, open hardware | 175 h (350 h extended) | Intermediate |
+| 2 | [Crumb Sandbox: one policy for everything an agent runs](https://gsoc.elixpo.com/ideas/crumb-sandbox/) | Crumb | Rust, agent security | 175 h (350 h extended) | Hard |
+| 3 | [LixBlogs on the Fediverse: ActivityPub and Webmention](https://gsoc.elixpo.com/ideas/lixblogs-fediverse/) | LixBlogs | Open protocols, federation | 175 h (350 h extended) | Hard |
+| 4 | [Portable LixBlogs: import from anywhere, export everything](https://gsoc.elixpo.com/ideas/lixblogs-portable/) | LixBlogs | Content formats, data portability | 175 h (350 h extended) | Intermediate |
+| 5 | [LixSketch agent editing: concurrent edits that merge](https://gsoc.elixpo.com/ideas/lixsketch-agent-editing/) | LixSketch | Concurrent editing, agents | 175 h (350 h extended) | Intermediate |
+| 6 | [Accessible LixSketch canvas](https://gsoc.elixpo.com/ideas/accessible-lixsketch-canvas/) | LixSketch | Accessibility | 175 h | Intermediate |
 
 The full descriptions, warm-up tasks and mentors are on
 [gsoc.elixpo.com/ideas](https://gsoc.elixpo.com/ideas/). The source text is in

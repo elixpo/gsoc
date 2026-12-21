@@ -8,7 +8,7 @@ tldr:
   - It covers conduct, 48-hour replies, absences, confidentiality, conflicts of interest and access.
   - Mentors also commit to weekly time, reviews and honest, on-time evaluations.
   - Each copy is countersigned by an organisation administrator. {{commitment-status}}
-  - [Browse the eight project ideas](/ideas/).
+  - [Browse the six project ideas](/ideas/).
 next:
   - /mentors/
   - /code-of-conduct/
@@ -23,6 +23,10 @@ programme coordinator), list the ideas they mentor, and sign and date it by
 hand. An organisation administrator countersigns each copy. A scan of every
 signed copy is published on this page, without personal contact details.
 {{commitment-status}}
+
+The ideas listed on a signed copy are the ones its signer mentored when they
+signed it, and may predate the final ideas list. Each person's current role
+is on each [idea page](/ideas/).
 
 ## What the commitment says
 

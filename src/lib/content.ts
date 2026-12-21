@@ -244,6 +244,7 @@ export const IDEA_SECTIONS = [
   "Stretch goals",
   "Out of scope",
   "How success is measured",
+  "Milestones",
   "Warm-up tasks",
   "Terms used on this page",
 ] as const;

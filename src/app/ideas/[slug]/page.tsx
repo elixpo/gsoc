@@ -31,6 +31,7 @@ const HINTS: Partial<Record<IdeaSection, string>> = {
   "Stretch goals": "Optional work, attempted only once the expected outcomes are complete.",
   "Out of scope": "Work that is not part of this project, even if it appears related.",
   "How success is measured": "The checks that confirm the work is complete.",
+  Milestones: "A suggested 12-week plan. Your proposal may reorder it; milestone 1 is always a design document your mentors approve before coding.",
   "Warm-up tasks": "Complete at least one before you submit a proposal, and share the result as a pull request or by email to the programme address.",
 };
 
@@ -41,6 +42,7 @@ const TOC = [
   { id: "stretch", text: "Stretch goals" },
   { id: "out-of-scope", text: "Out of scope" },
   { id: "success", text: "How success is measured" },
+  { id: "milestones", text: "Milestones" },
   { id: "material", text: "Material" },
   { id: "warm-up-tasks", text: "Warm-up tasks" },
   { id: "details", text: "Skills, size and mentors" },
@@ -177,6 +179,7 @@ export default async function IdeaPage({ params }: Props) {
           <Section id="stretch" title="Stretch goals" html={idea.sections["Stretch goals"]} />
           <Section id="out-of-scope" title="Out of scope" html={idea.sections["Out of scope"]} />
           <Section id="success" title="How success is measured" html={idea.sections["How success is measured"]} />
+          <Section id="milestones" title="Milestones" html={idea.sections["Milestones"]} />
 
           <section className="idea-section" aria-labelledby="material">
             <h2 id="material">Material</h2>

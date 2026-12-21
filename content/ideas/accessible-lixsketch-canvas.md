@@ -1,7 +1,7 @@
 ---
 title: Accessible LixSketch canvas
 slug: accessible-lixsketch-canvas
-order: 2
+order: 6
 theme: Accessibility
 size_hours: 175
 difficulty: Intermediate
@@ -79,6 +79,27 @@ and adds automated tests so that it stays usable.
   such as building a three-node flowchart.
 - NVDA and VoiceOver test scripts exist.
 - A WCAG checklist is mapped to the tests.
+
+## Milestones
+
+1. **Design document (weeks 1–2).** How the scene model from #244 drives
+   canvas focus, ARIA roles and a live announcer; the keyboard map for
+   reaching, selecting, moving and connecting shapes; and the test plan. Done
+   when the mentors approve it on #213.
+2. **Focus and roles (weeks 3–5).** The scene model is connected to the
+   canvas: shapes, frames and connections get roles, names and a focus order
+   that follows the model's reading order. Done when a screen reader can move
+   through a three-shape diagram and hear each shape's name and role.
+3. **Keyboard editing (weeks 5–8).** Reach, select, move, resize, label and
+   connect shapes without a mouse. Done when a three-node flowchart can be
+   built from the keyboard alone.
+4. **Announcements (weeks 8–9).** A live announcer for selections, edits,
+   connections, undo and redo, and changes arriving from collaborators. Done
+   when each is announced once, in tests.
+5. **Tests and checklist (weeks 10–12).** At least 8 keyboard-only Playwright
+   scenarios and an axe check in CI, NVDA and VoiceOver scripts, and a WCAG
+   checklist mapped to the tests. Done when CI runs them with zero serious
+   axe violations on the canvas.
 
 ## Warm-up tasks
 
