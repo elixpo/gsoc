@@ -1,15 +1,15 @@
 ---
 title: "Crumb Sandbox: one policy for everything an agent runs"
 slug: crumb-sandbox
-order: 4
+order: 2
 theme: Rust, agent security
-size_hours: 350
+size_hours: 175
 difficulty: Hard
 primary_mentor: Circuit-Overtime
 backup_mentor: ez-vivek
 repository: https://github.com/elixpo/crumb.elixpo
 setup: https://github.com/elixpo/crumb.elixpo/blob/main/docs/NEWCOMERS.md
-summary: Give Crumb one capability policy for every process an agent starts, enforced on Linux and macOS and proven by an adversarial escape suite in CI.
+summary: Give Crumb one capability policy for every process an agent starts, enforce it for MCP servers, skills and hooks, and prove it with an escape suite in CI.
 in_short: Make sure everything a Crumb agent starts, from shell commands to plug-in servers, can only touch the files and network it is allowed to, and prove it with tests that try to break out.
 skills:
   - Rust
@@ -18,7 +18,7 @@ skills:
 related_issues:
   - "326 Crumb Sandbox: one capability policy for everything an agent spawns"
   - "296 Sandbox agent shell commands on Linux (Landlock write confinement)"
-  - "488 macOS sandbox for agent commands (reserved for this idea)"
+  - "508 macOS Seatbelt write confinement for agent commands (merged)"
   - "489 Outbound network allowlist for agent shell commands (reserved for this idea)"
   - "329 evals/run.py: list scenarios without running them"
 ---
@@ -30,17 +30,27 @@ written in Rust: 29 crates and over 700 tests, packaged in Debian. An agent
 in Crumb starts many kinds of child processes: shell commands, external MCP
 servers, skills, hooks and delegated agent work.
 
-Only agent shell commands are confined today. On Linux, a Landlock ruleset
-limits their writes to the workspace, temporary folders and the usual
-toolchain caches (`crates/crumb-tools/src/sandbox.rs`,
-[#296](https://github.com/elixpo/crumb.elixpo/issues/296)). Credential stores are hidden and token variables are removed from their
-environment ([#499](https://github.com/elixpo/crumb.elixpo/pull/499));
-every other path stays readable. External MCP servers start with a cleared environment but no limits
-on files or network. There is no network policy, and nothing on macOS or
-Windows. Those parts are reserved for this project: maintainers will not build
-network rules (#489), Seatbelt support (#488) or confinement beyond shell
-commands before the programme. The list of every process Crumb spawns is in
-`docs/reference/spawned-processes.md`.
+Only agent shell commands and background jobs are confined today. On Linux,
+a Landlock ruleset limits their writes to the workspace, temporary folders
+and the usual toolchain caches (`crates/crumb-tools/src/sandbox.rs`,
+[#296](https://github.com/elixpo/crumb.elixpo/issues/296)); on macOS, a
+Seatbelt profile does the same
+([#508](https://github.com/elixpo/crumb.elixpo/pull/508)). Credential stores
+are hidden and token variables are removed from their environment
+([#499](https://github.com/elixpo/crumb.elixpo/pull/499)). Each of these is
+its own set of flags, not a shared policy.
+
+Everything else an agent starts is unconfined. `docs/reference/spawned-processes.md`
+lists every spawn site, and MCP servers, skills, hooks and sub-agents are all
+marked "not sandboxed": they start with a cleared environment but no limits
+on files or network. There is no network policy and no seccomp anywhere in
+Crumb. These parts are reserved for this project: maintainers will not build
+a shared policy, network rules
+([#489](https://github.com/elixpo/crumb.elixpo/issues/489)) or confinement
+beyond shell commands before the programme.
+
+No prior Landlock or seccomp experience is expected: warm-up task 2 is the
+way in, and the mentors will pair on the first enforcement change.
 
 Agent CLIs such as Codex already pair Landlock and seccomp on Linux with
 Seatbelt profiles on macOS, and that is prior art to study. What Crumb needs
@@ -54,24 +64,24 @@ as Crumb grows.
 
 ## Expected outcomes
 
-- One declarative capability policy (files read and write, network,
-  processes) applies to shell commands, MCP servers, skills and sub-agents
-  alike, and only explicit user approval widens it.
-- The policy is enforced on Linux (Landlock for files and TCP, seccomp where
-  Landlock cannot reach, such as UDP and DNS) and on macOS (Seatbelt), with an
-  honest fallback on Windows; `/permissions` shows what is really enforced.
-- An adversarial escape suite runs in CI and keeps the guarantees true.
+- One declarative, versioned capability policy (files read and write,
+  network, processes) applies to shell commands, MCP servers, skills, hooks
+  and sub-agents alike, and only explicit user approval widens it. The
+  existing Landlock and Seatbelt confinement is generated from it.
+- On Linux, MCP servers, skills, hooks and sub-agents run under the policy.
+- An adversarial escape suite runs in CI with no API key and keeps the
+  guarantees true, and `/permissions` reports what is really enforced.
 
-The project can be proposed at **175 hours**: the policy, plus Linux
-enforcement for MCP servers and skills. The **350-hour** version adds macOS,
-network rules and the full escape suite.
+The project is **175 hours**: the policy, Linux confinement for every spawn
+site, the escape suite and honest reporting. An experienced applicant may
+propose an extended **350-hour** version, which adds network rules (#489:
+Landlock for TCP, seccomp for UDP and DNS, a hostname allowlist) and the
+policy's read and network rules on macOS.
 
 ## Stretch goals
 
-- Per-connector policies for MCP servers declared in the marketplace
+- Per-server policies for MCP servers declared in the marketplace
   catalogue.
-- A `crumb sandbox doctor` command that explains what the current machine can
-  enforce.
 
 ## Out of scope
 
@@ -83,15 +93,46 @@ network rules and the full escape suite.
 
 - The policy format is documented and versioned, and every spawn site listed
   in `docs/reference/spawned-processes.md` goes through it.
-- On Linux, MCP servers and skills run confined, and network access is denied
-  unless approved, including UDP and DNS.
-- For 350 hours: the same policy is enforced on macOS through Seatbelt.
+- The existing sandbox tests pass unchanged after shell commands and the
+  Seatbelt profile move onto the policy.
+- On Linux, MCP servers, skills, hooks and sub-agents run confined, and the
+  spawned-processes table says so.
 - The escape suite (writes outside the workspace, persistence through tool
-  caches, network access, reading secrets) runs in CI on Linux, and on macOS
-  for 350 hours. A scripted model drives the escape attempts, so no API key
-  is needed; the scripted provider that exists inside the harness tests today
-  is extracted into a reusable test component.
-- `/permissions` reports the real enforcement state on every platform.
+  caches, reading secrets) runs in CI on Linux. A scripted model drives the
+  escape attempts, so no API key is needed; the scripted provider that exists
+  inside the harness tests today is extracted into a reusable test component.
+- `/permissions` and `crumb sandbox doctor` report the real enforcement state
+  per platform and per spawn site, and never claim protection that is not
+  there.
+- Extended version (350 hours): network access is denied unless approved,
+  including UDP and DNS and direct-IP bypasses, and the escape suite also runs
+  on macOS.
+
+## Milestones
+
+1. **Policy design (weeks 1–2).** A versioned policy for file read and write,
+   network and processes; merge rules for user, project and approval-widened
+   grants; and every spawn site mapped to it. Deliverable:
+   `docs/development/sandbox-policy.md`. Done when the mentors approve it on
+   #326 and every row of `spawned-processes.md` is classified.
+2. **Policy core (weeks 3–4).** A policy type and parser in `crumb-tools`; the
+   sandbox launcher takes a policy instead of separate flags; shell commands
+   and the Seatbelt profile are generated from it. Done when the existing
+   sandbox tests pass unchanged.
+3. **Confine every spawn site on Linux (weeks 4–7).** MCP servers, skills,
+   hooks and sub-agents start under the policy. Done when the
+   spawned-processes table says "yes" for each, and a test shows a confined
+   MCP server cannot write outside the workspace.
+4. **Escape suite (weeks 7–10).** Extract the scripted provider into a
+   reusable test crate and add escape tests to CI. Done when every escape
+   attempt fails on Linux CI with no API key.
+5. **Honest reporting (weeks 10–12).** `/permissions` and `crumb sandbox
+   doctor` show enforcement per platform and spawn site. Done when a machine
+   without Landlock, or Windows, is reported as "not enforced".
+
+Extended version (350 hours) adds two milestones: network policy (#489), and
+the policy's read and network rules on macOS with the escape suite on a
+macOS runner.
 
 ## Warm-up tasks
 

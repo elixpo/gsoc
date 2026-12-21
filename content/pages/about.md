@@ -9,7 +9,7 @@ tldr:
   - In October 2025 the Chapter repository merged 47 Hacktoberfest pull requests from 24 GitHub accounts.
   - Every step in the record links its public source and states the precision of its date.
   - Outside contributors also work in the participating projects: Senthil455 had 44 pull requests merged in LixBlogs in October 2026.
-  - [Browse the eight project ideas](/ideas/).
+  - [Browse the six project ideas](/ideas/).
 next:
   - /ideas/
   - /mentors/
@@ -110,8 +110,9 @@ work in Elixpo's product codebases:
   read a post ([#507](https://github.com/elixpo/blogs.elixpo/issues/507), #510–#512 and #515–#519) and opened
   fixes for them, which are now on `main`, merged directly or in a
   maintainer's combined pull request ([#548](https://github.com/elixpo/blogs.elixpo/pull/548),
-  [#549](https://github.com/elixpo/blogs.elixpo/pull/549)). Those reports led to the
-  [LixBlogs Access Policy idea](/ideas/lixblogs-read-access-policy/).
+  [#549](https://github.com/elixpo/blogs.elixpo/pull/549)). Those reports led
+  maintainers to plan one shared read policy for every LixBlogs route
+  ([#559](https://github.com/elixpo/blogs.elixpo/issues/559)).
 - **Karan Ray ([karanray06](https://github.com/karanray06))** had five pull
   requests merged in Elixpo Open Source in August 2026.
 

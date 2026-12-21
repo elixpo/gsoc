@@ -8,7 +8,7 @@ tldr:
   - Each project below lists its prerequisites and the exact commands its own CI or README uses, with the source file.
   - Where a project falls short today, its section says so under "Known limitations".
   - If a step asks for a secret, report it as a setup issue. Questions go to [gsoc@elixpo.com](mailto:gsoc@elixpo.com).
-  - Pick the idea you will work on: [browse the eight project ideas](/ideas/).
+  - Pick the idea you will work on: [browse the six project ideas](/ideas/).
 next:
   - /ideas/
   - /contributor-guide/
@@ -43,7 +43,8 @@ project. Where a project does not meet one yet, its section below says so.
 ## LixBlogs
 
 Repository: [elixpo/blogs.elixpo](https://github.com/elixpo/blogs.elixpo).
-Idea: [Access Policy](/ideas/lixblogs-read-access-policy/#warm-up-tasks).
+Ideas: [LixBlogs on the Fediverse](/ideas/lixblogs-fediverse/#warm-up-tasks)
+and [Portable LixBlogs](/ideas/lixblogs-portable/#warm-up-tasks).
 
 ### What runs without keys
 
@@ -86,7 +87,8 @@ Node's test runner ends with a summary. `# fail 0` means every test passed.
 ### Warm-up tasks
 
 See the warm-up tasks on the
-[Access Policy](/ideas/lixblogs-read-access-policy/#warm-up-tasks) idea page.
+[LixBlogs on the Fediverse](/ideas/lixblogs-fediverse/#warm-up-tasks) and
+[Portable LixBlogs](/ideas/lixblogs-portable/#warm-up-tasks) idea pages.
 
 ### Known limitations
 
@@ -102,7 +104,7 @@ See the warm-up tasks on the
 
 Repository: [elixpo/sketch.elixpo](https://github.com/elixpo/sketch.elixpo).
 Ideas: [accessible canvas](/ideas/accessible-lixsketch-canvas/#warm-up-tasks)
-and [collaborative agent editing](/ideas/lixsketch-agent-editing/#warm-up-tasks).
+and [agent editing](/ideas/lixsketch-agent-editing/#warm-up-tasks).
 
 ### What runs without keys
 
@@ -144,7 +146,7 @@ draw shapes.
 ### Warm-up tasks
 
 See the [accessible canvas](/ideas/accessible-lixsketch-canvas/#warm-up-tasks)
-and [collaborative agent editing](/ideas/lixsketch-agent-editing/#warm-up-tasks)
+and [agent editing](/ideas/lixsketch-agent-editing/#warm-up-tasks)
 idea pages.
 
 ### Known limitations
@@ -158,8 +160,7 @@ idea pages.
 ## Crumb
 
 Repository: [elixpo/crumb.elixpo](https://github.com/elixpo/crumb.elixpo).
-Ideas: [Crumb Sandbox](/ideas/crumb-sandbox/#warm-up-tasks)
-and [connector contract](/ideas/crumb-connector-contract/#warm-up-tasks).
+Idea: [Crumb Sandbox](/ideas/crumb-sandbox/#warm-up-tasks).
 
 ### What runs without keys
 
@@ -196,9 +197,7 @@ crate's tests end with `test result: ok.`
 
 ### Warm-up tasks
 
-See the [Crumb Sandbox](/ideas/crumb-sandbox/#warm-up-tasks) and
-[connector contract](/ideas/crumb-connector-contract/#warm-up-tasks) idea
-pages.
+See the [Crumb Sandbox](/ideas/crumb-sandbox/#warm-up-tasks) idea page.
 
 ### Known limitations
 
@@ -210,8 +209,7 @@ pages.
 ## Falera
 
 Repository: [elixpo/falera](https://github.com/elixpo/falera).
-Ideas: [Falera Simulator](/ideas/oreo-badge-simulator/#warm-up-tasks)
-and [FaleraOS update trust](/ideas/falera-update-trust/#warm-up-tasks).
+Idea: [Falera Simulator](/ideas/oreo-badge-simulator/#warm-up-tasks).
 
 ### What runs without keys
 
@@ -250,9 +248,8 @@ hardware abstraction every app is meant to go through.
 
 ### Warm-up tasks
 
-See the [Falera Simulator](/ideas/oreo-badge-simulator/#warm-up-tasks) and
-[FaleraOS update trust](/ideas/falera-update-trust/#warm-up-tasks) idea
-pages: run the tests, try the CLI without a badge, read how the CLI is tested
+See the [Falera Simulator](/ideas/oreo-badge-simulator/#warm-up-tasks) idea
+page: run the tests, try the CLI without a badge, read how the CLI is tested
 against fakes, and try the MicroPython unix port from MicroPython's own
 documentation.
 

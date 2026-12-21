@@ -8,7 +8,7 @@ banner, capacity statement, contact email) in `src/data/site.ts`.
 |---|---|
 | `pages/home.md` | `/` |
 | `pages/ideas.md` | `/ideas/` (intro; the table is built from `ideas/*.md`) |
-| `ideas/<slug>.md` | `/ideas/<slug>/` (sections: Description, Expected outcomes, Stretch goals, Out of scope, How success is measured, Warm-up tasks, Terms used on this page; `size_hours` is 90, 175 or 350) |
+| `ideas/<slug>.md` | `/ideas/<slug>/` (sections: Description, Expected outcomes, Stretch goals, Out of scope, How success is measured, Milestones, Warm-up tasks, Terms used on this page; `size_hours` is 90, 175 or 350) |
 | `pages/projects.md` + `projects/<slug>.md` | `/projects/` (one file per codebase; ideas and mentors are taken from the idea files) |
 | `pages/mentors.md` | `/mentors/` (intro; people come from `src/data/people.ts`) |
 | `pages/operations.md` | `/operations/` (how the programme runs: phases, weekly cadence and report, mentor cover, evaluations, escalation, after the programme; full handbook in `../operations/`) |
@@ -40,21 +40,19 @@ frontmatter: three to six short points with the page's most important facts or
 actions, shown as the numbered TL;DR row under the hero. Points are inline
 Markdown, so they may contain links. Keep them identical to the page body. The
 last point links back to the relevant project idea(s): the ideas of a codebase,
-or "Browse the eight project ideas" (`/ideas/`) on general pages. Idea pages
-build their TL;DR from the idea's frontmatter and end with "See all eight ideas".
+or "Browse the six project ideas" (`/ideas/`) on general pages. Idea pages
+build their TL;DR from the idea's frontmatter and end with "See all six ideas".
 
 ## Ideas
 
 | # | Idea | Theme | Size | Difficulty | Primary / backup mentor |
 |---|---|---|---|---|---|
-| 1 | [LixBlogs Access Policy: one read rule for every route](ideas/lixblogs-read-access-policy.md) | Security | 350 h | Hard | Vivek Yadav / Divyanshu Jha |
-| 2 | [Accessible LixSketch canvas](ideas/accessible-lixsketch-canvas.md) | Accessibility | 175 h | Intermediate | Divyanshu Jha / Vivek Yadav |
-| 3 | [LixSketch collaborative agent editing](ideas/lixsketch-agent-editing.md) | Agents, collaboration | 175 h | Intermediate | Ayushman Bhattacharya / Divyanshu Jha |
-| 4 | [Crumb Sandbox: one policy for everything an agent runs](ideas/crumb-sandbox.md) | Rust, agent security | 350 h | Hard | Ayushman Bhattacharya / Vivek Yadav |
-| 5 | [Crumb connector contract and offline conformance kit](ideas/crumb-connector-contract.md) | Rust, agent security | 175 h | Hard | Vivek Yadav / Ayushman Bhattacharya |
-| 6 | [Falera Simulator: FaleraOS and its CLI without a badge](ideas/oreo-badge-simulator.md) | Embedded, open hardware | 175 h | Intermediate | Ayushman Bhattacharya / Vivek Yadav |
-| 7 | [FaleraOS update trust: signed OTA and App Store](ideas/falera-update-trust.md) | Embedded security | 175 h | Hard | Ayushman Bhattacharya / Divyanshu Jha |
-| 8 | [LixBlogs Markdown converter: one round trip for every path](ideas/lixblogs-markdown-converter.md) | Content formats | 90 h | Intermediate | Divyanshu Jha / Souvik Das |
+| 1 | [Falera Simulator: FaleraOS and its CLI without a badge](ideas/oreo-badge-simulator.md) | Embedded, open hardware | 175 h | Intermediate | Ayushman Bhattacharya / Vivek Yadav |
+| 2 | [Crumb Sandbox: one policy for everything an agent runs](ideas/crumb-sandbox.md) | Rust, agent security | 175 h | Hard | Ayushman Bhattacharya / Vivek Yadav |
+| 3 | [LixBlogs on the Fediverse: ActivityPub and Webmention](ideas/lixblogs-fediverse.md) | Open protocols, federation | 175 h | Hard | Souvik Das / Ayushman Bhattacharya |
+| 4 | [Portable LixBlogs: import from anywhere, export everything](ideas/lixblogs-portable.md) | Content formats, data portability | 175 h | Intermediate | Divyanshu Jha / Souvik Das |
+| 5 | [LixSketch agent editing: concurrent edits that merge](ideas/lixsketch-agent-editing.md) | Concurrent editing, agents | 175 h | Intermediate | Souvik Das / Divyanshu Jha |
+| 6 | [Accessible LixSketch canvas](ideas/accessible-lixsketch-canvas.md) | Accessibility | 175 h | Intermediate | Divyanshu Jha / Vivek Yadav |
 
 This table is for reading on GitHub. The site builds its own table from the
 idea files, so if you change an idea, update this table in the same pull
