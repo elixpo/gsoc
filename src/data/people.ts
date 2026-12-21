@@ -90,7 +90,7 @@ export const PEOPLE: Person[] = [
     isPointOfContact: false,
     email: null,
     about: "Elixpo contributor to LixBlogs, LixSketch and Elixpo Mails.",
-    elixpoRole: null,
+    elixpoRole: "Core Contributor",
     bio: "Contributor to LixBlogs, LixSketch and Elixpo Mails, with merged pull requests across them, including LixBlogs' command-line tests and its versioned JSON output, and keeping private-organisation posts out of RSS, tag pages and search. For Google Summer of Code, a mentor.",
     portfolio: "https://me.elixpo.com/souvik",
   },
