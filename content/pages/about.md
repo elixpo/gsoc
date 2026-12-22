@@ -20,8 +20,8 @@ next:
 
 Elixpo maintainers prepare work for outside contributors, review their pull
 requests and merge them. They have done so in public in two Hacktoberfests.
-Google Summer of Code extends that work to a full programme: one contributor,
-one project and two mentors who know the code.
+Google Summer of Code extends that work to a full programme: two contributors,
+each with one project and two mentors who know the code.
 
 ## Community and mentoring record
 
