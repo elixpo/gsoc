@@ -2,10 +2,10 @@
 title: Our agenda
 description: Why Elixpo takes part in Google Summer of Code 2027: what we build in public, how we approve contributions and our commitments to contributors.
 heading: Our *agenda*
-lead: Elixpo takes part in Google Summer of Code to help one contributor become the supported owner of one part of a real project. This page sets out what Elixpo is, what it ships in public, how it decides what to approve, and what it commits to contributors.
+lead: Elixpo takes part in Google Summer of Code to help two contributors each become the supported owner of one part of a real project. This page sets out what Elixpo is, what it ships in public, how it decides what to approve, and what it commits to contributors.
 tldr:
   - Elixpo is an open-source project foundry: build in public, release as a project.
-  - Our aim: one contributor who becomes the supported owner of one part of one codebase.
+  - Our aim: two contributors, each the supported owner of one part of one codebase.
   - The ideas belong to four codebases released as hosted services, npm packages and a Debian package.
   - No Google Summer of Code idea involves payments, pricing or paid features.
   - Two mentors, human review, and replies within 48 hours on weekdays.
@@ -40,8 +40,8 @@ path:
 **newcomer → first contribution → understands one part of a project →
 designs and ships it with review → helps review others → keeps it running**
 
-In 2027 that means one contributor who becomes the supported owner of one
-part of one codebase: with two mentors, results that can be measured, and an
+In 2027 that means two contributors, each the supported owner of one
+part of one codebase: each with two mentors, results that can be measured, and an
 invitation to keep reviewing and maintaining that part after the programme.
 
 ## What we ship in public

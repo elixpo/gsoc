@@ -88,9 +88,9 @@ export const UDYAM_VERIFY_URL = "https://udyamregistration.gov.in/Udyam_Verify.a
 export const STATUS_BANNER =
   "Elixpo is applying to be a mentoring organisation for Google Summer of Code 2027. Organisation applications run 18 January – 2 February 2027, and Google publishes the accepted organisations on 18 February.";
 /** Intended intake, stated at the top of the ideas list as Google's mentor guide asks. */
-export const CAPACITY_STATEMENT = "In 2027 we plan to mentor one contributor, so every accepted contributor gets two mentors' full attention.";
+export const CAPACITY_STATEMENT = "In 2027 we plan to mentor two contributors, so every accepted contributor gets two mentors' full attention.";
 /** The same plan, stated in the home hero. */
-export const HOME_CAPACITY_SENTENCE = "In 2027 we plan to mentor one contributor, so every accepted contributor gets two mentors' full attention: a primary and a backup mentor on every project.";
+export const HOME_CAPACITY_SENTENCE = "In 2027 we plan to mentor two contributors, so every accepted contributor gets two mentors' full attention: a primary and a backup mentor on every project.";
 /** Mentors on every idea: one primary, one backup. */
 export const MENTORS_PER_IDEA = 2;
 /** Contributors Elixpo plans to mentor in 2027. */

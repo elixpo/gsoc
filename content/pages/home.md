@@ -2,11 +2,11 @@
 title: Elixpo and Google Summer of Code 2027
 description: Elixpo is applying to mentor in Google Summer of Code 2027: six project ideas across four open-source codebases, each with a primary and a backup mentor.
 heading: Elixpo is applying to mentor in *Google Summer of Code 2027*.
-lead: Elixpo builds open-source software for writing, drawing, agent tooling and open hardware. We have prepared six project ideas across four codebases. In 2027 we plan to mentor one contributor, so every accepted contributor gets two mentors' full attention: a primary and a backup mentor on every project. This site sets out the ideas, how to prepare an application and how we select contributors.
+lead: Elixpo builds open-source software for writing, drawing, agent tooling and open hardware. We have prepared six project ideas across four codebases. In 2027 we plan to mentor two contributors, so every accepted contributor gets two mentors' full attention: a primary and a backup mentor on every project. This site sets out the ideas, how to prepare an application and how we select contributors.
 tldr:
   - Elixpo is applying to mentor in Google Summer of Code 2027. Google decides which organisations take part.
   - [Six project ideas](/ideas/) across four open-source codebases, each with a primary and a backup mentor.
-  - In 2027 we plan to mentor one contributor, so every accepted contributor gets two mentors' full attention.
+  - In 2027 we plan to mentor two contributors, so every accepted contributor gets two mentors' full attention.
   - To start: ==choose an idea, set it up, complete a warm-up task==, then follow the [contributor guide](/contributor-guide/).
   - Questions: [gsoc@elixpo.com](mailto:gsoc@elixpo.com).
   - [Browse the six project ideas](/ideas/).
@@ -50,7 +50,7 @@ the [official Google Summer of Code site](https://summerofcode.withgoogle.com/).
 - Organisation applications run 18 January – 2 February 2027. Google
   publishes the accepted organisations on 18 February, and contributor
   applications run 15–30 March. See the [timeline](/timeline/).
-- In 2027 we plan to mentor **one contributor**.
+- In 2027 we plan to mentor **two contributors**, each with two mentors.
 
 Prospective contributors can read the ideas, ask questions and contribute to
 the repositories now.
@@ -102,12 +102,12 @@ Ayushman Bhattacharya, lead organisation administrator:
 - **Mentoring programmes:** mentor in GirlScript Summer of Code 2025, Open
   Source Contribution Initiative (OSCI) 2025 and ESSOC 2026.
 
-Google Summer of Code extends this work to one contributor, one project and a
-full programme. The [community and mentoring record](/about/) lists each step
+Google Summer of Code extends this work to two contributors, each with one
+project and a full programme. The [community and mentoring record](/about/) lists each step
 with its source.
 ## Why we are applying
 
-- **One contributor, done well.** A newcomer learns a production codebase and
+- **Two contributors, done well.** Each newcomer learns a production codebase and
   ships one well-defined piece of it under review.
 - **Mentorship, not just merges.** Two mentors on every idea, human review and
   replies within 48 hours on weekdays.

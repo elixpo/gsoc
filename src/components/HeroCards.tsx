@@ -201,7 +201,7 @@ const CARDS: Record<string, () => React.ReactNode> = {
       label="Our agenda at a glance"
       title="At a glance"
       facts={[
-        { label: "Aim", value: "One contributor who becomes the supported owner of one part of one codebase" },
+        { label: "Aim", value: "Two contributors, each the supported owner of one part of one codebase" },
         { label: "Codebases", value: PROJECTS.length },
         { label: "Payments", value: "No GSoC idea involves payments, pricing or paid features" },
       ]}
