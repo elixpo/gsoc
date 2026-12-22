@@ -152,7 +152,7 @@ export const CAPACITY_COVER_MARKDOWN = [
 export const SETUP_NOTE = "Set up from the README; no private keys needed.";
 
 /** Date the content was last reviewed; used for the sitemap. */
-export const CONTENT_REVIEWED = "2026-11-22";
+export const CONTENT_REVIEWED = "2026-12-22";
 
 /**
  * Primary navigation in three groups, shown with a hairline spacer between
