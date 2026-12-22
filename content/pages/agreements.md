@@ -1,8 +1,8 @@
 ---
 title: Mentor and administrator agreements
-description: The one-page commitment every Elixpo GSoC 2027 mentor and administrator signs by hand, with signed copies published as they are completed.
+description: The one-page commitment every Elixpo GSoC 2027 mentor and administrator signed by hand, with all five signed copies published here.
 heading: Mentor and administrator *agreements*
-lead: Everyone who mentors, administers or coordinates Elixpo's Google Summer of Code programme signs the same one-page commitment by hand. Scans of the signed copies are published here as they are completed, so contributors know exactly what to expect.
+lead: Everyone who mentors, administers or coordinates Elixpo's Google Summer of Code programme signs the same one-page commitment by hand. Scans of all five signed copies are published here, so contributors know exactly what to expect.
 tldr:
   - Every organiser and mentor signs the same one-page commitment, by hand.
   - It covers conduct, 48-hour replies, absences, confidentiality, conflicts of interest and access.

@@ -34,40 +34,40 @@ export const AGREEMENTS: Agreement[] = [
     roles: ["Programme coordinator"],
     title: "Programme coordinator commitment, GSoC 2027",
     document: "/agreements/anwe-ch-gsoc-2027-commitment.pdf",
-    status: "awaiting-signature",
-    signedOn: null,
+    status: "signed",
+    signedOn: "2026-12-21",
   },
   {
     github: "Circuit-Overtime",
     roles: ["Lead organisation administrator", "Mentor"],
     title: "Organisation administrator and mentor commitment, GSoC 2027",
     document: "/agreements/Circuit-Overtime-gsoc-2027-commitment.pdf",
-    status: "awaiting-signature",
-    signedOn: null,
+    status: "signed",
+    signedOn: "2026-12-15",
   },
   {
     github: "ez-vivek",
     roles: ["Organisation administrator", "Mentor"],
     title: "Organisation administrator and mentor commitment, GSoC 2027",
     document: "/agreements/ez-vivek-gsoc-2027-commitment.pdf",
-    status: "awaiting-signature",
-    signedOn: null,
+    status: "signed",
+    signedOn: "2026-12-19",
   },
   {
     github: "divyanshuj91",
     roles: ["Mentor"],
     title: "Mentor commitment, GSoC 2027",
     document: "/agreements/divyanshuj91-gsoc-2027-commitment.pdf",
-    status: "awaiting-signature",
-    signedOn: null,
+    status: "signed",
+    signedOn: "2026-12-16",
   },
   {
     github: "dasouvik122005",
     roles: ["Mentor"],
     title: "Mentor commitment, GSoC 2027",
     document: "/agreements/dasouvik122005-gsoc-2027-commitment.pdf",
-    status: "awaiting-signature",
-    signedOn: null,
+    status: "signed",
+    signedOn: "2026-12-15",
   },
 ];
 
@@ -79,5 +79,8 @@ export const COMMITMENT_DEADLINE = "January 2027";
 export const COMMITMENT_STATUS_TEXT = ALL_COMMITMENTS_SIGNED
   ? "Every organiser and mentor has signed the commitment; the signed copies are on the agreements page."
   : `Each organiser and mentor will sign the commitment by ${COMMITMENT_DEADLINE}; signed copies appear on the agreements page as they are completed.`;
-/** The same sentence as Markdown, included in content/ with `{{commitment-status}}`. */
-export const COMMITMENT_STATUS_MARKDOWN = COMMITMENT_STATUS_TEXT.replace("the agreements page", "the [agreements page](/agreements/)");
+/** The same sentence as Markdown, included in content/ with `{{commitment-status}}`. The link never sits right before
+ * punctuation, because check_site.py joins text nodes with spaces ("page ." would not match the sentence). */
+export const COMMITMENT_STATUS_MARKDOWN = ALL_COMMITMENTS_SIGNED
+  ? COMMITMENT_STATUS_TEXT.replace("the signed copies", "the [signed copies](/agreements/)")
+  : COMMITMENT_STATUS_TEXT.replace("the agreements page", "the [agreements page](/agreements/)");
