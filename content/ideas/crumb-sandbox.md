@@ -19,7 +19,7 @@ related_issues:
   - "326 Crumb Sandbox: one capability policy for everything an agent spawns"
   - "296 Sandbox agent shell commands on Linux (Landlock write confinement)"
   - "508 macOS Seatbelt write confinement for agent commands (merged)"
-  - "489 Outbound network allowlist for agent shell commands (reserved for this idea)"
+  - "489 Outbound network allowlist: shell baseline shipped, remaining work reserved"
   - "329 evals/run.py: list scenarios without running them"
 ---
 
@@ -40,14 +40,14 @@ are hidden and token variables are removed from their environment
 ([#499](https://github.com/elixpo/crumb.elixpo/pull/499)). Each of these is
 its own set of flags, not a shared policy.
 
-Everything else an agent starts is unconfined. `docs/reference/spawned-processes.md`
-lists every spawn site, and MCP servers, skills, hooks and sub-agents are all
-marked "not sandboxed": they start with a cleared environment but no limits
-on files or network. There is no network policy and no seccomp anywhere in
-Crumb. These parts are reserved for this project: maintainers will not build
-a shared policy, network rules
-([#489](https://github.com/elixpo/crumb.elixpo/issues/489)) or confinement
-beyond shell commands before the programme.
+Crumb v2.5 added a shell-only network baseline through
+[#688](https://github.com/elixpo/crumb.elixpo/pull/688), including modes and
+a hostname allowlist for agent commands. It does not cover every spawn site
+or enforce UDP and DNS rules. `docs/reference/spawned-processes.md` maps the
+other processes, including MCP servers, skills, hooks and sub-agents. The
+shared policy, confinement beyond shell commands, and remaining network work
+in [#528](https://github.com/elixpo/crumb.elixpo/issues/528) are reserved for
+this project; please do not implement those milestones before the programme.
 
 No prior Landlock or seccomp experience is expected: warm-up task 2 is the
 way in, and the mentors will pair on the first enforcement change.
@@ -74,9 +74,9 @@ as Crumb grows.
 
 The project is **175 hours**: the policy, Linux confinement for every spawn
 site, the escape suite and honest reporting. An experienced applicant may
-propose an extended **350-hour** version, which adds network rules (#489:
-Landlock for TCP, seccomp for UDP and DNS, a hostname allowlist) and the
-policy's read and network rules on macOS.
+propose an extended **350-hour** version, which builds on the shell network
+baseline: network rules for other spawn sites, UDP and DNS, and the policy's
+read and network rules on macOS. See milestone #528 for the remaining work.
 
 ## Stretch goals
 
@@ -130,9 +130,9 @@ policy's read and network rules on macOS.
    doctor` show enforcement per platform and spawn site. Done when a machine
    without Landlock, or Windows, is reported as "not enforced".
 
-Extended version (350 hours) adds two milestones: network policy (#489), and
-the policy's read and network rules on macOS with the escape suite on a
-macOS runner.
+Extended version (350 hours) adds two milestones: extend the existing shell
+network baseline (#528), and apply the policy's read and network rules on
+macOS with the escape suite on a macOS runner.
 
 ## Warm-up tasks
 
