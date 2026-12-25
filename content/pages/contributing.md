@@ -5,7 +5,7 @@ heading: Contributing to *the programme*
 lead: You do not have to wait for Google Summer of Code to take part. You can help shape the project ideas, improve this site and contribute to the participating projects now.
 tldr:
   - Suggest or improve an idea in [GitHub Discussions](https://github.com/orgs/elixpo/discussions); email us for private matters.
-  - Report mistakes on this site to the same address until its source repository is public.
+  - Report mistakes on this site to [gsoc@elixpo.com](mailto:gsoc@elixpo.com).
   - Small fixes, tests and documentation are welcome in the [participating codebases](/projects/) at any time.
   - The Code of Conduct and the AI policy apply everywhere.
   - [Browse the six project ideas](/ideas/).
