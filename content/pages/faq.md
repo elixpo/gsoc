@@ -74,9 +74,12 @@ features, and Elixpo does not currently accept sponsorship funds. See
 
 ## Can I propose my own idea?
 
-Yes. Describe it in an email to
-[gsoc@elixpo.com](mailto:gsoc@elixpo.com) first. It must fit one codebase and
-have a mentor who agrees to review it.
+Yes. Discuss it first in [GitHub Discussions](https://github.com/orgs/elixpo/discussions),
+or email [gsoc@elixpo.com](mailto:gsoc@elixpo.com) for private matters. It
+should fit one codebase and have a mentor who agrees to review it. A primary
+and backup mentor must agree on scope and availability before we can support
+the project; feedback does not guarantee selection. See
+[proposing your own idea](/ideas/#proposing-your-own-idea).
 
 ## Can I apply for more than one idea?
 

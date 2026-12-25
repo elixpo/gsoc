@@ -4,7 +4,7 @@ description: Contribute to Elixpo's Google Summer of Code programme: suggest or 
 heading: Contributing to *the programme*
 lead: You do not have to wait for Google Summer of Code to take part. You can help shape the project ideas, improve this site and contribute to the participating projects now.
 tldr:
-  - Suggest or improve an idea by writing to [gsoc@elixpo.com](mailto:gsoc@elixpo.com).
+  - Suggest or improve an idea in [GitHub Discussions](https://github.com/orgs/elixpo/discussions); email us for private matters.
   - Report mistakes on this site to the same address until its source repository is public.
   - Small fixes, tests and documentation are welcome in the [participating codebases](/projects/) at any time.
   - The Code of Conduct and the AI policy apply everywhere.
@@ -17,11 +17,13 @@ next:
 
 ## Suggest or improve an idea
 
-Write to [gsoc@elixpo.com](mailto:gsoc@elixpo.com) to suggest a new idea or
-to improve an existing one, for example a clearer outcome, a
-missing setup step or a better warm-up task. Name the idea and the codebase,
-and describe the problem it solves. A new idea, or a change to an idea's size
-or mentors, needs agreement from both mentors named on it.
+Use [GitHub Discussions](https://github.com/orgs/elixpo/discussions) to suggest
+a new idea or improve an existing one; email
+[gsoc@elixpo.com](mailto:gsoc@elixpo.com) for private matters. Name the idea
+and codebase and describe the problem it solves. See
+[proposing your own idea](/ideas/#proposing-your-own-idea) for the review path.
+A new idea, or a change to an idea's size or mentors, needs agreement from
+both mentors named on it.
 
 {{discussions}}
 
