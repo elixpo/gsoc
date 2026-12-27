@@ -44,4 +44,4 @@ The idea should fit one Elixpo codebase. A mentor must agree to review it;
 before a project can be supported, a primary and backup mentor need to agree
 on its scope and availability. Feedback does not guarantee selection. Submit
 the final proposal through the official GSoC website during the application
-period if Elixpo is accepted as a mentoring organisation.
+period only if Google selects Elixpo as a mentoring organisation.

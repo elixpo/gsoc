@@ -137,7 +137,7 @@ const CARDS: Record<string, () => React.ReactNode> = {
       title="At a glance"
       stats={[
         { value: 4, label: "criteria" },
-        { value: PLANNED_CONTRIBUTORS, label: "contributor in 2027" },
+        { value: PLANNED_CONTRIBUTORS, label: "contributors planned for 2027" },
       ]}
       facts={[
         { label: "Criteria", value: "Understanding of the problem, a prior contribution, communication, a realistic plan" },
@@ -186,7 +186,7 @@ const CARDS: Record<string, () => React.ReactNode> = {
       label="The programme at a glance"
       title="At a glance"
       stats={[
-        { value: PLANNED_CONTRIBUTORS, label: "contributor" },
+        { value: PLANNED_CONTRIBUTORS, label: "contributors planned" },
         { value: MENTORS_PER_IDEA, label: "mentors: primary and backup" },
       ]}
       facts={[
@@ -215,7 +215,7 @@ const CARDS: Record<string, () => React.ReactNode> = {
       stats={[
         { value: mentorCount, label: "mentors" },
         { value: hasRole("organisation administrator"), label: "admins" },
-        { value: PLANNED_CONTRIBUTORS, label: "planned contributor" },
+        { value: PLANNED_CONTRIBUTORS, label: "planned contributors" },
       ]}
       facts={[
         { label: "On GitHub since", value: "February 2024" },
