@@ -2,13 +2,13 @@
 title: Project ideas
 description: Elixpo's six project ideas for Google Summer of Code 2027, each with size, difficulty, a primary and a backup mentor, expected outcomes and success measures.
 heading: Project ideas *for 2027*
-lead: Each idea is a defined piece of work in one Elixpo codebase, with expected outcomes, out-of-scope items, success measures and two mentors. Choose one idea and build your proposal around it.
+lead: Explore six defined projects in Elixpo codebases, or discuss an idea of your own with the community before preparing your proposal.
 tldr:
   - Six ideas in four codebases, all 175 hours; five also describe a 350-hour extended version.
   - Every idea has a 12-week milestone plan; milestone 1 is always a design your mentors approve.
   - Two ideas are Hard and four are Intermediate; the warm-up tasks are the easy way in.
   - Every idea has a primary and a backup mentor; ==complete a warm-up task before you write your proposal==.
-  - Your own idea? Describe it to [gsoc@elixpo.com](mailto:gsoc@elixpo.com) first.
+  - Your own idea? Discuss it in [GitHub Discussions](https://github.com/orgs/elixpo/discussions), or email us for private matters.
   - Compare them in [all ideas at a glance](#ideas-overview), then open an idea for its warm-up tasks.
 next:
   - /projects/
@@ -34,6 +34,14 @@ Terms are defined in the [glossary](/glossary/).
 
 ## Proposing your own idea
 
-You may propose an idea of your own. Describe it in an email to
-[gsoc@elixpo.com](mailto:gsoc@elixpo.com) before writing a proposal. It must fit one codebase and have a mentor who agrees to
-review it.
+You may propose an idea outside the six listed above. Start a discussion in
+[GitHub Discussions](https://github.com/orgs/elixpo/discussions) before
+writing your proposal, or email [gsoc@elixpo.com](mailto:gsoc@elixpo.com)
+if your question is private. Describe the codebase, problem, expected
+outcomes, proposed project size and how to test the result.
+
+The idea should fit one Elixpo codebase. A mentor must agree to review it;
+before a project can be supported, a primary and backup mentor need to agree
+on its scope and availability. Feedback does not guarantee selection. Submit
+the final proposal through the official GSoC website during the application
+period if Elixpo is accepted as a mentoring organisation.
