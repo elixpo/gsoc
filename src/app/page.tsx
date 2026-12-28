@@ -20,7 +20,7 @@ const inWords = (count: number) => NUMBER_WORDS[count] ?? String(count);
 
 /** The stats row in the hero panel: numerals, equal cells, one baseline. */
 const STATS = [
-  { value: PLANNED_CONTRIBUTORS, label: "contributor in 2027" },
+  { value: PLANNED_CONTRIBUTORS, label: "contributors planned for 2027" },
   { value: IDEAS.length, label: "project ideas" },
   { value: MENTORS_PER_IDEA, label: "mentors on every idea" },
   { value: PROJECTS.length, label: "codebases" },

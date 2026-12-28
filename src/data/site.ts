@@ -94,7 +94,7 @@ export const HOME_CAPACITY_SENTENCE = "In 2027 we plan to mentor two contributor
 /** Mentors on every idea: one primary, one backup. */
 export const MENTORS_PER_IDEA = 2;
 /** Contributors Elixpo plans to mentor in 2027. */
-export const PLANNED_CONTRIBUTORS = 1;
+export const PLANNED_CONTRIBUTORS = 2;
 
 /**
  * The credential strip under the home hero. Verified facts only, worded as in

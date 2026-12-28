@@ -6,7 +6,7 @@ lead: Short answers to the questions a Google Summer of Code reviewer is likely 
 tldr:
   - Elixpo has developed open source in public on GitHub ==since February 2024==.
   - The source code of all four participating codebases is ==licensed under the MIT License==.
-  - Four mentors, two administrators and a coordinator, for one planned contributor.
+  - Four mentors, two administrators and a coordinator, for two planned contributors.
   - Every answer below links the page or public record that supports it.
   - Contact: [gsoc@elixpo.com](mailto:gsoc@elixpo.com).
   - [Browse the six project ideas](/ideas/).
