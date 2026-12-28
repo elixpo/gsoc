@@ -1,8 +1,8 @@
 ---
 title: Our agenda
-description: Why Elixpo takes part in Google Summer of Code 2027: what we build in public, how we approve contributions and our commitments to contributors.
+description: Why Elixpo is applying for Google Summer of Code 2027: what we build in public, how we review contributions and support contributors.
 heading: Our *agenda*
-lead: Elixpo takes part in Google Summer of Code to help two contributors each become the supported owner of one part of a real project. This page sets out what Elixpo is, what it ships in public, how it decides what to approve, and what it commits to contributors.
+lead: Elixpo is applying to Google Summer of Code to help two contributors each become the supported owner of one part of a real project. This page sets out what Elixpo is, what it ships in public, how it decides what to approve, and what it commits to contributors if selected.
 tldr:
   - Elixpo is an open-source project foundry: build in public, release as a project.
   - Our aim: two contributors, each the supported owner of one part of one codebase.

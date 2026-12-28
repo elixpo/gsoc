@@ -20,8 +20,10 @@ next:
 
 Elixpo maintainers prepare work for outside contributors, review their pull
 requests and merge them. They have done so in public in two Hacktoberfests.
-Google Summer of Code extends that work to a full programme: two contributors,
-each with one project and two mentors who know the code.
+Elixpo is applying to be a mentoring organisation for Google Summer of Code
+2027. If selected, we plan to mentor two contributors, each with a primary
+and a backup mentor. This would be Elixpo's first year in the programme;
+Google decides which organisations participate.
 
 ## Community and mentoring record
 
@@ -98,6 +100,14 @@ non-monetary: Elixpo does not currently ask for, accept, hold or pass on
 organisation-level sponsorship money.
 
 Evidence: [community partnership programme](https://elixpo.com/partnerships).
+
+### Community collaboration and individual experience
+
+Elixpo's [community partnerships](https://elixpo.com/partnerships) include
+past in-kind event support. The [GDG on Campus JIS University chapter](https://gdg.community.dev/gdg-on-campus-jis-university-kolkata-india/)
+lists Elixpo among its partners and Ayushman Bhattacharya as an alumni
+organiser. His GDG role is individual experience, not a Google Summer of Code
+affiliation or endorsement of Elixpo.
 
 ## Outside contributors in the participating projects
 
