@@ -20,8 +20,8 @@ next:
 
 A programme run by Google in which contributors new to open source work on an
 open-source project for several months, with mentors, and receive a stipend.
-Mentoring organisations such as Elixpo provide the project ideas and the
-mentors. See the [home page](/#what-is-google-summer-of-code) or the
+Selected mentoring organisations provide project ideas and mentors. Elixpo
+is applying to be one for 2027. See the [home page](/#what-is-google-summer-of-code) or the
 [official site](https://summerofcode.withgoogle.com/).
 
 ## What is Elixpo's status for 2027?
