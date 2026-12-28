@@ -101,7 +101,7 @@ organisation-level sponsorship money.
 
 Evidence: [community partnership programme](https://elixpo.com/partnerships).
 
-### Community collaboration and individual experience
+## Community collaboration and individual experience
 
 Elixpo's [community partnerships](https://elixpo.com/partnerships) include
 past in-kind event support. The [GDG on Campus JIS University chapter](https://gdg.community.dev/gdg-on-campus-jis-university-kolkata-india/)
