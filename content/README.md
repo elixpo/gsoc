@@ -48,7 +48,7 @@ build their TL;DR from the idea's frontmatter and end with "See all six ideas".
 | # | Idea | Theme | Size | Difficulty | Primary / backup mentor |
 |---|---|---|---|---|---|
 | 1 | [Falera Simulator: FaleraOS and its CLI without a badge](ideas/oreo-badge-simulator.md) | Embedded, open hardware | 175 h | Intermediate | Ayushman Bhattacharya / Vivek Yadav |
-| 2 | [Crumb Sandbox: one policy for everything an agent runs](ideas/crumb-sandbox.md) | Rust, agent security | 175 h | Hard | Ayushman Bhattacharya / Vivek Yadav |
+| 2 | [Crumb Evaluation Workbench: keyless, comparable agent evals](ideas/crumb-eval-workbench.md) | Rust, Python, agent evaluation | 175 h | Hard | Ayushman Bhattacharya / Vivek Yadav |
 | 3 | [LixBlogs on the Fediverse: ActivityPub and Webmention](ideas/lixblogs-fediverse.md) | Open protocols, federation | 175 h | Hard | Souvik Das / Ayushman Bhattacharya |
 | 4 | [Portable LixBlogs: import from anywhere, export everything](ideas/lixblogs-portable.md) | Content formats, data portability | 175 h | Intermediate | Divyanshu Jha / Souvik Das |
 | 5 | [LixSketch agent editing: concurrent edits that merge](ideas/lixsketch-agent-editing.md) | Concurrent editing, agents | 175 h | Intermediate | Souvik Das / Divyanshu Jha |

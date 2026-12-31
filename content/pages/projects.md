@@ -8,7 +8,7 @@ tldr:
   - Each entry links its repository, README, contribution guidelines and licence.
   - Each entry lists the ideas it hosts and their mentors.
   - Every project can be set up from its public repository, without private keys: see the [warm-up page](/warm-up/).
-  - Ideas by codebase: Falera, [Falera Simulator](/ideas/oreo-badge-simulator/); Crumb, [Crumb Sandbox](/ideas/crumb-sandbox/); LixBlogs, [LixBlogs on the Fediverse](/ideas/lixblogs-fediverse/) and [Portable LixBlogs](/ideas/lixblogs-portable/); LixSketch, [LixSketch agent editing](/ideas/lixsketch-agent-editing/) and [Accessible LixSketch canvas](/ideas/accessible-lixsketch-canvas/).
+  - Ideas by codebase: Falera, [Falera Simulator](/ideas/oreo-badge-simulator/); Crumb, [Crumb Evaluation Workbench](/ideas/crumb-eval-workbench/); LixBlogs, [LixBlogs on the Fediverse](/ideas/lixblogs-fediverse/) and [Portable LixBlogs](/ideas/lixblogs-portable/); LixSketch, [LixSketch agent editing](/ideas/lixsketch-agent-editing/) and [Accessible LixSketch canvas](/ideas/accessible-lixsketch-canvas/).
 next:
   - /ideas/
   - /contributor-guide/
