@@ -160,7 +160,7 @@ idea pages.
 ## Crumb
 
 Repository: [elixpo/crumb.elixpo](https://github.com/elixpo/crumb.elixpo).
-Idea: [Crumb Sandbox](/ideas/crumb-sandbox/#warm-up-tasks).
+Idea: [Crumb Evaluation Workbench](/ideas/crumb-eval-workbench/#warm-up-tasks).
 
 ### What runs without keys
 
@@ -197,7 +197,7 @@ crate's tests end with `test result: ok.`
 
 ### Warm-up tasks
 
-See the [Crumb Sandbox](/ideas/crumb-sandbox/#warm-up-tasks) idea page.
+See the [Crumb Evaluation Workbench](/ideas/crumb-eval-workbench/#warm-up-tasks) idea page.
 
 ### Known limitations
 

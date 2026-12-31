@@ -46,7 +46,7 @@ next:
   [agent editing](/ideas/lixsketch-agent-editing/).
 - **[Crumb](/projects/#crumb)** is a self-hosted agent harness and
   natural-language terminal, written in Rust, that controls what AI agents
-  may do. Idea: [Crumb Sandbox](/ideas/crumb-sandbox/).
+  may do. Idea: [Crumb Evaluation Workbench](/ideas/crumb-eval-workbench/).
 - **[Falera](/projects/#oreo)** is an open MicroPython operating system and
   hardware design for an ESP32-S3 conference badge. Idea:
   [Falera Simulator](/ideas/oreo-badge-simulator/).

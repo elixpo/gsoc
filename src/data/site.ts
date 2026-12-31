@@ -30,7 +30,7 @@ export const START_THREADS = [
 /** One Discussions thread per idea, by idea slug. scripts/check_site.py checks that every idea has one. */
 export const IDEA_DISCUSSIONS: Record<string, number> = {
   "oreo-badge-simulator": 96,
-  "crumb-sandbox": 94,
+  "crumb-eval-workbench": 94,
   "lixblogs-fediverse": 127,
   "lixblogs-portable": 128,
   "lixsketch-agent-editing": 93,
@@ -152,7 +152,7 @@ export const CAPACITY_COVER_MARKDOWN = [
 export const SETUP_NOTE = "Set up from the README; no private keys needed.";
 
 /** Date the content was last reviewed; used for the sitemap. */
-export const CONTENT_REVIEWED = "2026-12-22";
+export const CONTENT_REVIEWED = "2026-12-31";
 
 /**
  * Primary navigation in three groups, shown with a hairline spacer between
